@@ -63,6 +63,26 @@ def verify_files():
     checks = data("13/checks.json")
     check(len(checks) == 8 and all(c["pass"] and c["expected"] == c["actual"] for c in checks), "Проверки WMS")
 
+def verify_comparison():
+    problems = rows("04/problems.csv")
+    codes = {f"A{i}" for i in [1, 2, 3, 6, 11, 12, 13, 14, 16, 17, 18, 20, 21, 22, 23]}
+    check(len(problems) == 17 and {r[1] for r in problems} == codes | {"Цикл", "Завершение"}, "17 недостатков")
+
+    def number(text):
+        return float(text.replace(",", "."))
+
+    actual = rows("06/bs/resources.csv")
+    comparison = rows("06/utilization.csv")
+    check(len(actual) == len(comparison) == 5, "Пять ресурсов")
+    for r in comparison:
+        name, count, operations, duration, busy, available, percent, used, total, target, _ = r
+        check(int(busy) == int(operations) * int(duration), name)
+        check(int(available) == int(count) * 86400, name)
+        check(abs(100 * int(busy) / int(available) - number(percent)) < 1e-6, name)
+        source, = [x for x in actual if name in x[0]]
+        check([count, total, used, target] == source[1:5], name)
+        check(abs(100 * number(used) / number(total) - number(target)) < 1e-6, name)
+
 def verify_values():
     main = data("06/bs/result.json")
     check(main["engine"] == "bs" and (main["started"], main["finished"], main["duration"]) == (649, 647, 2100), "Результат")
@@ -92,4 +112,5 @@ def verify_values():
 if __name__ == "__main__":
     verify_links()
     verify_files()
+    verify_comparison()
     verify_values()
