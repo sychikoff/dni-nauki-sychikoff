@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:archimate="http://www.archimatetool.com/archimate"
+ name="SIBUR AS-IS Architecture" id="sibur-model">
+
+ <folder name="Views" id="views" type="diagrams">
+  <element xsi:type="archimate:ArchimateDiagramModel" name="AS-IS Enterprise Architecture" id="view-asis">
+   <child xsi:type="archimate:ArchimateDiagramModelArchimateObject" id="obj-b1" archimateElement="b1">
+    <bounds x="50" y="50" width="300" height="80"/>
+   </child>
+   <child xsi:type="archimate:ArchimateDiagramModelArchimateObject" id="obj-b2" archimateElement="b2">
+    <bounds x="50" y="170" width="300" height="80"/>
+   </child>
+   <child xsi:type="archimate:ArchimateDiagramModelArchimateObject" id="obj-a1" archimateElement="a1">
+    <bounds x="50" y="320" width="250" height="80"/>
+   </child>
+   <child xsi:type="archimate:ArchimateDiagramModelArchimateObject" id="obj-a2" archimateElement="a2">
+    <bounds x="350" y="320" width="250" height="80"/>
+   </child>
+   <child xsi:type="archimate:ArchimateDiagramModelArchimateObject" id="obj-t1" archimateElement="t1">
+    <bounds x="50" y="500" width="300" height="80"/>
+   </child>
+  </element>
+ </folder>
+
+ <folder name="Elements" id="elements" type="elements">
+  <element xsi:type="archimate:BusinessFunction" id="b1" name="Основные бизнес-процессы"/>
+  <element xsi:type="archimate:BusinessService" id="b2" name="Складская логистика и управление качеством"/>
+  <element xsi:type="archimate:ApplicationComponent" id="a1" name="ERP"/>
+  <element xsi:type="archimate:ApplicationComponent" id="a2" name="WMS"/>
+  <element xsi:type="archimate:Node" id="t1" name="Серверная инфраструктура"/>
+ </folder>
+
+</archimate:model>

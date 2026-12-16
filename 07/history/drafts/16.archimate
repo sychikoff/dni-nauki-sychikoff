@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:archimate="http://www.archimatetool.com/archimate"
+ name="SIBUR AS-IS Architecture" id="b3d6d0d1-a4dc-4c8f-b3c7-f8b685697c88">
+ <folder name="Strategy" id="strategy" type="elements"/>
+ <folder name="Business" id="business" type="elements">
+  <element xsi:type="archimate:BusinessFunction" id="bf1" name="Основные бизнес-процессы"/>
+  <element xsi:type="archimate:BusinessService" id="bs1" name="Складская логистика"/>
+  <element xsi:type="archimate:BusinessService" id="bs2" name="Управление качеством"/>
+ </folder>
+ <folder name="Application" id="application" type="elements">
+  <element xsi:type="archimate:ApplicationComponent" id="app1" name="ERP"/>
+  <element xsi:type="archimate:ApplicationComponent" id="app2" name="WMS"/>
+  <element xsi:type="archimate:ApplicationComponent" id="app3" name="LIMS"/>
+ </folder>
+ <folder name="Technology" id="technology" type="elements">
+  <element xsi:type="archimate:Node" id="tech1" name="Серверная инфраструктура"/>
+  <element xsi:type="archimate:Node" id="tech2" name="Сетевое оборудование"/>
+ </folder>
+ <folder name="Views" id="views" type="diagrams">
+  <element xsi:type="archimate:ArchimateDiagramModel" id="view1" name="AS-IS Enterprise Architecture">
+  </element>
+ </folder>
+</archimate:model>

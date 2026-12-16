@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:archimate="http://www.archimatetool.com/archimate"
+ name="SIBUR AS-IS Architecture" id="sibur-full">
+
+ <folder name="Business" id="business" type="elements">
+  <element xsi:type="archimate:BusinessFunction" id="bf1" name="Основные бизнес-процессы"/>
+  <element xsi:type="archimate:BusinessFunction" id="bf2" name="Вспомогательные процессы"/>
+  <element xsi:type="archimate:BusinessService" id="bs1" name="Складская логистика"/>
+  <element xsi:type="archimate:BusinessService" id="bs2" name="Управление качеством"/>
+ </folder>
+
+ <folder name="Application" id="application" type="elements">
+  <element xsi:type="archimate:ApplicationComponent" id="app1" name="ERP"/>
+  <element xsi:type="archimate:ApplicationComponent" id="app2" name="WMS"/>
+  <element xsi:type="archimate:ApplicationComponent" id="app3" name="LIMS"/>
+  <element xsi:type="archimate:ApplicationComponent" id="app4" name="Docsvision"/>
+  <element xsi:type="archimate:ApplicationComponent" id="app5" name="PI System"/>
+  <element xsi:type="archimate:ApplicationComponent" id="app6" name="DataBriz"/>
+ </folder>
+
+ <folder name="Technology" id="technology" type="elements">
+  <element xsi:type="archimate:Node" id="t1" name="Серверная инфраструктура"/>
+  <element xsi:type="archimate:Node" id="t2" name="Базы данных"/>
+  <element xsi:type="archimate:Node" id="t3" name="Сетевое оборудование"/>
+ </folder>
+
+ <folder name="Views" id="views" type="diagrams">
+  <element xsi:type="archimate:ArchimateDiagramModel" id="view1" name="AS-IS Enterprise Architecture">
+   <child xsi:type="archimate:DiagramModelArchimateObject" id="v1" archimateElement="bf1">
+    <bounds x="80" y="80" width="250" height="70"/>
+   </child>
+   <child xsi:type="archimate:DiagramModelArchimateObject" id="v2" archimateElement="bs1">
+    <bounds x="80" y="180" width="250" height="70"/>
+   </child>
+   <child xsi:type="archimate:DiagramModelArchimateObject" id="v3" archimateElement="app1">
+    <bounds x="80" y="330" width="200" height="70"/>
+   </child>
+   <child xsi:type="archimate:DiagramModelArchimateObject" id="v4" archimateElement="app2">
+    <bounds x="320" y="330" width="200" height="70"/>
+   </child>
+   <child xsi:type="archimate:DiagramModelArchimateObject" id="v5" archimateElement="t1">
+    <bounds x="80" y="500" width="250" height="70"/>
+   </child>
+  </element>
+ </folder>
+
+</archimate:model>

@@ -1,0 +1,52 @@
+[
+  {
+    "run_name": "ПСВ T 320 · 9vubk",
+    "resource": "ПСВ · Место контроля ОТК",
+    "capacity": 3,
+    "available_s": 41193.0,
+    "used_s": 30091.0,
+    "utilization_pct": 73.048819,
+    "cost": 0.0,
+    "queue_end": 509.0
+  },
+  {
+    "run_name": "ПСВ T 320 · 9vubk",
+    "resource": "ПСВ · Погрузчик с водителем",
+    "capacity": 2,
+    "available_s": 27462.0,
+    "used_s": 21932.0,
+    "utilization_pct": 79.863084,
+    "cost": 0.0,
+    "queue_end": 568.0
+  },
+  {
+    "run_name": "ПСВ T 320 · 9vubk",
+    "resource": "ПСВ · Пост регистрации",
+    "capacity": 1,
+    "available_s": 13731.0,
+    "used_s": 1590.0,
+    "utilization_pct": 11.579637,
+    "cost": 0.0,
+    "queue_end": 0.0
+  },
+  {
+    "run_name": "ПСВ T 320 · 9vubk",
+    "resource": "ПСВ · Приёмщик",
+    "capacity": 1,
+    "available_s": 13731.0,
+    "used_s": 2130.0,
+    "utilization_pct": 15.512344,
+    "cost": 0.0,
+    "queue_end": 0.0
+  },
+  {
+    "run_name": "ПСВ T 320 · 9vubk",
+    "resource": "ПСВ · Штабелёр с водителем",
+    "capacity": 1,
+    "available_s": 13731.0,
+    "used_s": 8575.0,
+    "utilization_pct": 62.449931,
+    "cost": 0.0,
+    "queue_end": 0.0
+  }
+]

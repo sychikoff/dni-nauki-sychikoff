@@ -1,0 +1,11 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
+*.png binary
+*.vsdx binary
+*.docm binary
+*.docx binary
+*.xlsx binary
+*.pdf binary
+*.zip binary

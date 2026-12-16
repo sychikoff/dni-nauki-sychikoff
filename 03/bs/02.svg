@@ -1,0 +1,910 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Создано Microsoft Visio, экспорт SVG 02C8 - A0 Управление входящими потоками готовой продукции на складе.svg Page-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="11.6929in" height="8.26772in"
+		viewBox="0 0 841.89 595.276" xml:space="preserve" color-interpolation-filters="sRGB" class="st16">
+	<title>Basic Flowchart Template</title>
+	<desc>Create flowcharts, top-down diagrams, information tracking diagrams, process planning diagrams, and structure prediction diagrams. Contains connectors and links.</desc>
+	<v:documentProperties v:langID="1033" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvConvertTheme"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#e8eef7;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.48}
+		.st2 {fill:#000000;font-family:Arial;font-size:1.00001em}
+		.st3 {fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.48}
+		.st4 {fill:#e8eef7;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.48;visibility:hidden}
+		.st5 {marker-end:url(#mrkr4-27);stroke:#4677bf;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.48}
+		.st6 {fill:#4677bf;fill-opacity:1;stroke:#4677bf;stroke-opacity:1;stroke-width:0.16}
+		.st7 {fill:#ffffff;stroke:none;stroke-linecap:butt}
+		.st8 {fill:#000000;font-family:Arial;font-size:0.666664em}
+		.st9 {font-size:1em}
+		.st10 {stroke:#4677bf;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.48}
+		.st11 {marker-end:url(#);stroke:#4677bf;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.48}
+		.st12 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:7.2}
+		.st13 {marker-end:url(#mrkr4-27);marker-start:url(#mrkr10-165);stroke:#4677bf;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.48}
+		.st14 {fill:#4677bf;fill-opacity:1;stroke:#4677bf;stroke-opacity:1;stroke-width:0.21052631578947}
+		.st15 {marker-start:url(#mrkr10-165);stroke:#4677bf;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.48}
+		.st16 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr4-27" class="st6" v:arrowType="4" v:arrowSize="2" v:setback="12.5" refX="-12.5" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-6.25,-6.25) "/>
+		</marker>
+		<g id="lend10">
+			<path
+					d="M 0 0.75 C -0.414214 0.75 -0.75 0.414214 -0.75 0 -0.75 -0.414214 -0.414214 -0.75 0 -0.75 0.414214 -0.75 0.75 -0.414214 0.75 0 0.75 0.414214 0.414214 0.75 0 0.75 Z "
+					style="stroke:none"/>
+		</g>
+		<marker id="mrkr10-165" class="st14" v:arrowType="10" v:arrowSize="1" v:setback="2.8125" refX="2.8125" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend10" transform="scale(4.75) "/>
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<v:custProps>
+			<v:cp v:nameU="AskOnDrop" v:lbl="Ask On Drop" v:type="3" v:sortKey="visXAsk" v:langID="1033" v:val="VT0(0):5"/>
+		</v:custProps>
+		<v:userDefs>
+			<v:ud v:nameU="SchemeName" v:val="VT4(Default)"/>
+			<v:ud v:nameU="BS_Version" v:prompt="" v:val="VT4(6.0.8882)"/>
+		</v:userDefs>
+		<title>Page-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<v:layer v:name="Flowchart" v:index="0"/>
+		<v:layer v:name="Connector" v:index="1"/>
+		<v:layer v:name="NoGlue" v:index="2" v:snap="false" v:glue="false"/>
+		<v:layer v:name="TextLabels" v:index="3" v:snap="false" v:glue="false"/>
+		<v:layer v:name="Соединительная линия" v:index="4"/>
+		<g id="group2-1" transform="translate(14.1732,-14.1732)" v:mID="2" v:groupContext="group" v:layerMember="0">
+			<v:custProps>
+				<v:cp v:nameU="Node" v:lbl="Node" v:type="0" v:sortKey="visDiagram0" v:langID="1033" v:val="VT4()"/>
+				<v:cp v:nameU="Title" v:lbl="Title" v:type="0" v:sortKey="visDiagram1" v:langID="1033" v:val="VT4()"/>
+				<v:cp v:nameU="Number" v:lbl="Number" v:type="0" v:sortKey="visDiagram2" v:langID="1033" v:val="VT4()"/>
+				<v:cp v:nameU="PageOffset" v:lbl="Page Offset" v:type="1" v:format="5 mm;7.5 mm;10 mm;12.5 mm;15 mm;17.5 mm;20 mm"
+						v:sortKey="visDiagram3" v:langID="1033" v:val="VT4(12.5 mm)"/>
+				<v:cp v:nameU="Node" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="0" v:cal="0" v:val="VT4(A0)"/>
+				<v:cp v:nameU="Title" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="0" v:cal="0" v:val="VT4(Управление входящими потоками готовой продукции на складе)"/>
+				<v:cp v:nameU="Number" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="0" v:cal="0" v:val="VT4(1.0)"/>
+				<v:cp v:nameU="PageOffset" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="0" v:cal="0" v:val="VT4(5 mm)"/>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(2f833a8f-bd03-4f7b-890b-266f50bfd475)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="PageOffset" v:val="VT0(0.49212598425197):24"/>
+				<v:ud v:nameU="Scale" v:val="VT0(1):26"/>
+				<v:ud v:nameU="TitleHeight" v:val="VT0(0.23622047244094):24"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(11):26"/>
+				<v:ud v:nameU="PageOffset" v:prompt="" v:val="VT0(0.19685039370079):24"/>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(885efd44-7edd-4a23-8ca8-bbea89748092)"/>
+			</v:userDefs>
+			<title>Title block</title>
+			<g id="shape3-2" v:mID="3" v:groupContext="shape" v:layerMember="2" transform="translate(125.33,0)">
+				<title>Лист.3</title>
+				<desc>TITLE:</desc>
+				<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+				<v:textRect cx="307.256" cy="586.772" width="614.52" height="17.0079"/>
+				<rect x="0" y="578.268" width="614.513" height="17.0079" class="st1"/>
+				<text x="2" y="590.37" class="st2" v:langID="1033"><v:paragraph/><v:tabList/>TITLE:</text>			</g>
+			<g id="shape4-5" v:mID="4" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.4</title>
+				<rect x="0" y="28.3465" width="813.543" height="566.929" class="st3"/>
+			</g>
+			<g id="shape5-7" v:mID="5" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.5</title>
+				<desc>NODE:</desc>
+				<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+				<v:textRect cx="62.6648" cy="586.772" width="125.33" height="17.0079"/>
+				<rect x="0" y="578.268" width="125.33" height="17.0079" class="st1"/>
+				<text x="2" y="590.37" class="st2" v:langID="1033"><v:paragraph/><v:tabList/>NODE:  </text>			</g>
+			<g id="shape6-10" v:mID="6" v:groupContext="shape" v:layerMember="2" transform="translate(739.843,0)">
+				<title>Лист.6</title>
+				<desc>NO.:</desc>
+				<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+				<v:textRect cx="36.8504" cy="586.772" width="73.71" height="17.0079"/>
+				<rect x="0" y="578.268" width="73.7008" height="17.0079" class="st1"/>
+				<text x="2" y="590.37" class="st2" v:langID="1033"><v:paragraph/><v:tabList/>NO.:</text>			</g>
+			<g id="shape7-13" v:mID="7" v:groupContext="shape" v:layerMember="2" transform="translate(768.189,0)">
+				<title>Лист.7</title>
+				<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+				<v:textRect cx="22.6772" cy="586.772" width="45.36" height="17.0079"/>
+				<rect x="0" y="578.268" width="45.3543" height="17.0079" class="st4"/>
+				<text x="14.34" y="590.37" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>1.0</text>			</g>
+			<g id="shape8-16" v:mID="8" v:groupContext="shape" v:layerMember="2" transform="translate(28.3465,0)">
+				<title>Лист.8</title>
+				<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+				<v:textRect cx="48.4916" cy="586.772" width="96.99" height="17.0079"/>
+				<rect x="0" y="578.268" width="96.9832" height="17.0079" class="st4"/>
+				<text x="41.15" y="590.37" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>A0</text>			</g>
+			<g id="shape9-19" v:mID="9" v:groupContext="shape" v:layerMember="2" transform="translate(159.345,0)">
+				<title>Лист.9</title>
+				<v:userDefs>
+					<v:ud v:nameU="Offset" v:val="VT0(0.47244094488189):24"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(2,2,2,2)" v:tabSpace="42.5197"/>
+				<v:textRect cx="290.249" cy="586.772" width="580.5" height="17.0079"/>
+				<rect x="0" y="578.268" width="580.497" height="17.0079" class="st4"/>
+				<text x="111.71" y="590.37" class="st2" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Управление входящими потоками готовой продукции на складе</text>			</g>
+		</g>
+		<g id="shape10-22" v:mID="10" v:groupContext="shape" v:layerMember="4" transform="translate(5.66929,-435.118)">
+			<title>Dynamic connector</title>
+			<desc>Готовая продукция из производственных цехов</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(69240794-4c3e-4477-850a-36bc8e846f1c)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4()"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="51.0236" cy="588.189" width="106.09" height="27.2035"/>
+			<path d="M0 588.19 L132.9 588.19" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="3.09409" y="578.589" width="95.859" height="19.1997" class="st7"/>
+			<text x="10.38" y="585.79" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Готовая продукция из<v:newlineChar/><tspan
+						x="3.09" dy="1.2em" class="st9"> </tspan>производственных цехов</text>		</g>
+		<g id="shape11-31" v:mID="11" v:groupContext="shape" v:layerMember="4" transform="translate(0,-355.748)">
+			<title>Dynamic connector.11</title>
+			<desc>Приёмо-сдаточные накладные и сертификаты качества</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(e7f9ff1a-166e-494e-a2a9-cd3ab56c447a)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="52.1209" cy="588.189" width="111.58" height="36.8035"/>
+			<path d="M0 588.19 L105.08 588.19" class="st10"/>
+			<path d="M110.35 588.19 L124.92 588.19" class="st10"/>
+			<path d="M130.2 588.19 L184.45 588.19" class="st10"/>
+			<path d="M189.72 588.19 L195.79 588.19" class="st10"/>
+			<path d="M201.06 588.19 L263.29 588.19" class="st11"/>
+			<rect v:rectContext="textBkgnd" x="1.44589" y="573.789" width="101.35" height="28.7996" class="st12"/>
+			<text x="16.25" y="580.99" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Приёмо-сдаточные<v:newlineChar/><tspan
+						x="1.45" dy="1.2em" class="st9"> </tspan>накладные и сертификаты<v:newlineChar/><tspan x="34.54" dy="1.2em"
+						class="st9"> </tspan>качества</text>		</g>
+		<g id="shape12-44" v:mID="12" v:groupContext="shape" v:layerMember="4" transform="translate(11.3386,-265.039)">
+			<title>Dynamic connector.12</title>
+			<desc>Производственный план-график</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(62b89232-4b37-4fe6-934b-992a373c2ee3)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="34.0157" cy="588.189" width="81.8" height="27.2035"/>
+			<path d="M0 588.19 L93.74 588.19" class="st10"/>
+			<path d="M99.01 588.19 L173.11 588.19" class="st10"/>
+			<path d="M178.38 588.19 L184.45 588.19" class="st10"/>
+			<path d="M189.72 588.19 L297.84 588.19" class="st10"/>
+			<path d="M303.11 588.19 L312.01 588.19" class="st10"/>
+			<path d="M317.28 588.19 L371.01 588.19" class="st11"/>
+			<rect v:rectContext="textBkgnd" x="-1.76923" y="578.589" width="71.5699" height="19.1997" class="st12"/>
+			<text x="-1.77" y="585.79" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Производственный<v:newlineChar/><tspan
+						x="9.46" dy="1.2em" class="st9"> </tspan>план-график</text>		</g>
+		<g id="shape14-57" v:mID="14" v:groupContext="shape" v:layerMember="4" transform="translate(229.606,-425.197)">
+			<title>Dynamic connector.14</title>
+			<desc>Принятая продукция на хранении</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(3a08da30-d391-401e-862f-6cd34e549019)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="36.8504" cy="606.614" width="56.44" height="36.8035"/>
+			<path d="M0 595.28 L12.76 595.28 A8.50394 8.50394 0 0 1 21.26 603.78 L21.26 626.46 A8.50394 8.50394 -180 0 0 29.76 634.96
+						 L33.69 634.96" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="13.7451" y="592.214" width="46.2104" height="28.7996" class="st12"/>
+			<text x="18.92" y="599.41" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Принятая <v:newlineChar/><tspan
+						x="17.46" dy="1.2em" class="st9">продукция <v:newlineChar/></tspan><tspan x="13.75" dy="1.2em" class="st9">на хранении</tspan></text>		</g>
+		<g id="shape15-66" v:mID="15" v:groupContext="shape" v:layerMember="4" transform="translate(473.386,-272.126)">
+			<title>Dynamic connector.15</title>
+			<desc>Приходные ордера и записи в WMS</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(d0f7e443-023d-4e6a-a346-c7b025d0ab84)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="36.8504" cy="603.78" width="71.45" height="36.8035"/>
+			<path d="M0 595.28 L12.76 595.28 A8.50394 8.50394 0 0 1 21.26 603.78 L21.26 627.17 A7.79527 7.79527 -180 0 0 29.06 634.96
+						 L30.85 634.96" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="6.24329" y="589.38" width="61.2142" height="28.7996" class="st12"/>
+			<text x="15.65" y="596.58" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Приходные <v:newlineChar/><tspan
+						x="6.24" dy="1.2em" class="st9">ордера и записи<v:newlineChar/></tspan><tspan x="22.73" dy="1.2em"
+						class="st9"> </tspan>в WMS</text>		</g>
+		<g id="shape16-75" v:mID="16" v:groupContext="shape" v:layerMember="4" transform="translate(744.095,-120.472)">
+			<title>Dynamic connector.16</title>
+			<desc>Отчёты о приёмке и остатках</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(06a6a02b-100a-41ad-a033-61274e40ac9d)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="38.9764" cy="588.189" width="48.07" height="36.8035"/>
+			<path d="M0 588.19 L71.95 588.19" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="20.0567" y="573.789" width="37.8394" height="28.7996" class="st12"/>
+			<text x="21.68" y="580.99" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Отчёты о <v:newlineChar/><tspan
+						x="20.06" dy="1.2em" class="st9">приёмке и<v:newlineChar/></tspan><tspan x="21.78" dy="1.2em" class="st9"> </tspan>остатках</text>		</g>
+		<g id="shape17-84" v:mID="17" v:groupContext="shape" v:layerMember="4" transform="translate(595.276,-198.425)">
+			<title>Dynamic connector.17</title>
+			<desc>Информация о расхождениях и браке для ОТК и производства</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(7d173a18-30b2-4f5e-804f-2224f3200c73)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="33.9247" cy="586.312" width="74.46" height="46.4035"/>
+			<path d="M0 595.28 L12.76 595.28 A8.50394 8.50394 0 0 1 21.26 603.78 L21.26 622.2 A8.50394 8.50394 -180 0 0 29.76 630.71
+						 L57.78 630.71" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="2.92321" y="567.112" width="62.003" height="38.3997" class="st12"/>
+			<text x="6.1" y="574.31" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Информация о <v:newlineChar/><tspan
+						x="7.41" dy="1.2em" class="st9">расхождениях <v:newlineChar/></tspan><tspan x="2.92" dy="1.2em" class="st9">и браке для ОТК <v:newlineChar/></tspan><tspan
+						x="5.03" dy="1.2em" class="st9">и производства</tspan></text>		</g>
+		<g id="shape18-94" v:mID="18" v:groupContext="shape" v:layerMember="4" transform="translate(155.906,-595.276)">
+			<title>Dynamic connector.18</title>
+			<desc>Регламенты предприятия по приёмке готовой продукции</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(ee57f8cd-fec9-465b-adf4-ad253c019d63)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="7.08661" cy="623.622" width="106" height="36.8035"/>
+			<path d="M7.09 595.28 L7.09 725.34" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="-40.7973" y="609.222" width="95.7678" height="28.7996" class="st12"/>
+			<text x="-40.8" y="616.42" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Регламенты предприятия<v:newlineChar/><tspan
+						x="-15.1" dy="1.2em" class="st9"> </tspan>по приёмке <v:newlineChar/><tspan x="-27.81" dy="1.2em"
+						class="st9">готовой продукции</tspan></text>		</g>
+		<g id="shape19-103" v:mID="19" v:groupContext="shape" v:layerMember="4" transform="translate(432.283,-595.276)">
+			<title>Dynamic connector.19</title>
+			<desc>Учетная политика</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(e82b9524-d9a7-46e8-85f8-ad5f3210d7bc)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="7.08661" cy="616.535" width="77.02" height="17.6036"/>
+			<path d="M7.09 595.28 L7.09 867.07" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="-26.3054" y="611.736" width="66.784" height="9.59985" class="st12"/>
+			<text x="-26.31" y="618.94" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Учетная политика</text>		</g>
+		<g id="shape20-110" v:mID="20" v:groupContext="shape" v:layerMember="4" transform="translate(545.669,-595.276)">
+			<title>Dynamic connector.20</title>
+			<desc>Стандарты системы менеджмента качества</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(64b986fa-0db3-4a08-8b70-5aa4c0f3f6d9)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="7.08664" cy="616.535" width="98.92" height="27.2035"/>
+			<path d="M7.09 595.28 L7.09 940.77" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="-37.2586" y="606.936" width="88.6904" height="19.1997" class="st12"/>
+			<text x="-30.58" y="614.14" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Стандарты системы<v:newlineChar/><tspan
+						x="-37.26" dy="1.2em" class="st9"> </tspan>менеджмента качества</text>		</g>
+		<g id="shape21-118" v:mID="21" v:groupContext="shape" v:layerMember="4" transform="translate(311.811,-595.276)">
+			<title>Dynamic connector.21</title>
+			<desc>Внутренние приказы и должностные инструкции</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(bf2d5d96-8fda-4768-9ac0-02e6d5332532)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="7.08661" cy="623.622" width="87.14" height="36.8035"/>
+			<path d="M7.09 595.28 L7.09 793.37" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="-31.368" y="609.222" width="76.9092" height="28.7996" class="st12"/>
+			<text x="-31.37" y="616.42" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Внутренние приказы<v:newlineChar/><tspan
+						x="-22.51" dy="1.2em" class="st9"> </tspan>и должностные <v:newlineChar/><tspan x="-13.92" dy="1.2em"
+						class="st9">инструкции</tspan></text>		</g>
+		<g id="shape22-127" v:mID="22" v:groupContext="shape" v:layerMember="4" transform="translate(423.78,-49.6063)">
+			<title>Dynamic connector.22</title>
+			<desc>Кладовщик-оператор WMS</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(3eee7a5a-643c-47bd-a2dd-1eecd72f267b)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="8.50396" cy="581.102" width="111.05" height="17.6036"/>
+			<path d="M7.09 595.28 L7.09 390.09" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="-41.9075" y="576.303" width="100.823" height="9.59985" class="st12"/>
+			<text x="-41.91" y="583.5" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Кладовщик-оператор WMS</text>		</g>
+		<g id="shape23-134" v:mID="23" v:groupContext="shape" v:layerMember="4" transform="translate(687.402,-42.5197)">
+			<title>Dynamic connector.23</title>
+			<desc>ПК, серверная и кабельная инфраструктура</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(43069192-f946-454c-b6a9-24e8217f7a29)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="7.08661" cy="574.016" width="73.25" height="36.8035"/>
+			<path d="M7.09 595.28 L7.09 530.41" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="-23.3096" y="559.616" width="60.7923" height="28.7996" class="st12"/>
+			<text x="-23.31" y="566.82" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>ПК, серверная и <v:newlineChar/><tspan
+						x="-12.42" dy="1.2em" class="st9">кабельная <v:newlineChar/></tspan><tspan x="-23.18" dy="1.2em"
+						class="st9">инфраструктура</tspan></text>		</g>
+		<g id="shape24-143" v:mID="24" v:groupContext="shape" v:layerMember="4" transform="translate(180,-49.6063)">
+			<title>Dynamic connector.24</title>
+			<desc>Погрузочно-разгрузочная техника, сканеры и терминалы</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(a5cda35d-5c42-432f-a23a-8207b45c9377)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="4.25198" cy="573.58" width="107.25" height="36.8035"/>
+			<path d="M7.09 595.28 L7.09 248.36" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="-43.1484" y="559.18" width="94.8008" height="28.7996" class="st12"/>
+			<text x="-43.15" y="566.38" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Погрузочно-разгрузочная <v:newlineChar/><tspan
+						x="-31.3" dy="1.2em" class="st9">техника, сканеры и <v:newlineChar/></tspan><tspan x="-16.66" dy="1.2em"
+						class="st9">терминалы</tspan></text>		</g>
+		<g id="shape25-152" v:mID="25" v:groupContext="shape" v:layerMember="4" transform="translate(304.724,-49.6063)">
+			<title>Dynamic connector.25</title>
+			<desc>1C:WMS</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(e84cf223-effd-476f-99b3-61e7e696c2bc)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="7.08663" cy="574.016" width="42.23" height="17.6036"/>
+			<path d="M7.09 595.28 L7.09 316.39" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="-8.9132" y="569.216" width="31.9996" height="9.59985" class="st12"/>
+			<text x="-8.91" y="576.42" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>1C:WMS</text>		</g>
+		<g id="shape60-159" v:mID="60" v:groupContext="shape" v:layerMember="4" transform="translate(119.055,-362.835)">
+			<title>Dynamic connector.60</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(a9e3861b-24aa-4ce3-a183-6b5f75a0f535)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M0 593.93 L0 593.57 L0 535.75 A8.50394 8.50394 0 0 1 8.5 527.24 L19.51 527.24" class="st13"/>
+		</g>
+		<g id="shape62-167" v:mID="62" v:groupContext="shape" v:layerMember="4" transform="translate(127.559,-272.126)">
+			<title>Dynamic connector.62</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(c904aec5-ce65-4b7b-9c92-2e3af3f12007)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M0 593.93 L0 593.57 L0 462.05 A8.50393 8.50393 0 0 1 8.5 453.54 L11.01 453.54" class="st13"/>
+		</g>
+		<g id="shape63-174" v:mID="63" v:groupContext="shape" v:layerMember="4" transform="translate(107.717,-442.205)">
+			<title>Dynamic connector.63</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(d9bc1f8b-3343-4816-8ae3-fc4b17391223)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M0 596.63 L0 596.99 L0 658.96 A4.35118 4.35118 -180 0 0 4.35 663.31 L8.7 663.31" class="st15"/>
+			<path d="M13.97 663.31 L17.21 663.31" class="st10"/>
+			<path d="M22.48 663.31 L76.73 663.31" class="st10"/>
+			<path d="M82.01 663.31 L88.07 663.31" class="st10"/>
+			<path d="M93.34 663.31 L155.57 663.31" class="st11"/>
+		</g>
+		<g id="shape64-185" v:mID="64" v:groupContext="shape" v:layerMember="4" transform="translate(119.055,-362.835)">
+			<title>Dynamic connector.64</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(0e04f9f7-783f-43bb-8674-b4d3653bb23e)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M0 596.63 L0 596.99 L0 660.37 A2.93386 2.93386 -180 0 0 2.93 663.31 L5.87 663.31" class="st15"/>
+			<path d="M11.14 663.31 L65.4 663.31" class="st10"/>
+			<path d="M70.67 663.31 L76.73 663.31" class="st10"/>
+			<path d="M82.01 663.31 L190.12 663.31" class="st10"/>
+			<path d="M195.39 663.31 L204.29 663.31" class="st10"/>
+			<path d="M209.57 663.31 L263.29 663.31" class="st11"/>
+		</g>
+		<g id="shape65-197" v:mID="65" v:groupContext="shape" v:layerMember="4" transform="translate(107.717,-442.205)">
+			<title>Dynamic connector.65</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(b490a18d-c93d-4d21-8793-59e0cacba76b)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M0 596.63 L0 596.99 L0 807.45 A8.50394 8.50394 -180 0 0 8.5 815.96 L76.73 815.96" class="st15"/>
+			<path d="M82.01 815.96 L88.07 815.96" class="st10"/>
+			<path d="M93.34 815.96 L201.46 815.96" class="st10"/>
+			<path d="M206.73 815.96 L215.63 815.96" class="st10"/>
+			<path d="M220.9 815.96 L307.76 815.96" class="st10"/>
+			<path d="M313.03 815.96 L320.51 815.96" class="st10"/>
+			<path d="M325.79 815.96 L396.52 815.96" class="st11"/>
+		</g>
+		<g id="shape66-210" v:mID="66" v:groupContext="shape" v:layerMember="4" transform="translate(354.331,-357.165)">
+			<title>Dynamic connector.66</title>
+			<desc>Подтверждение Качества продукции</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(659dbe7e-6e3b-4398-adfb-47454742f550)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="31.1811" cy="617.953" width="71.94" height="36.8035"/>
+			<path d="M0 595.28 L6.38 595.28 A6.37795 6.37795 0 0 1 12.76 601.65 L12.76 637.8 A8.50394 8.50394 -180 0 0 21.26 646.3
+						 L28.02 646.3" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="1.43929" y="603.553" width="59.4836" height="28.7996" class="st12"/>
+			<text x="1.44" y="610.75" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Подтверждение <v:newlineChar/><tspan
+						x="14.14" dy="1.2em" class="st9">Качества<v:newlineChar/></tspan><tspan x="10.61" dy="1.2em" class="st9"> </tspan>продукции</text>		</g>
+		<g id="shape68-219" v:mID="68" v:groupContext="shape" v:layerMember="4" transform="translate(99.2126,-272.126)">
+			<title>Dynamic connector.68</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(6ff62309-b06e-439e-8240-68219e0d8951)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M-0 596.63 L-0 596.99 L-0 688.82 A8.50394 8.50394 -180 0 0 8.5 697.32 L85.24 697.32" class="st15"/>
+			<path d="M90.51 697.32 L96.58 697.32" class="st10"/>
+			<path d="M101.85 697.32 L209.96 697.32" class="st10"/>
+			<path d="M215.23 697.32 L224.14 697.32" class="st10"/>
+			<path d="M229.41 697.32 L316.26 697.32" class="st10"/>
+			<path d="M321.53 697.32 L329.02 697.32" class="st10"/>
+			<path d="M334.29 697.32 L381.26 697.32 A8.50394 8.50394 0 0 1 389.76 705.83 L389.76 710.08 A8.50394 8.50394 -180 0 0
+						 398.27 718.58 L443.82 718.58" class="st10"/>
+			<path d="M449.09 718.58 L450.91 718.58" class="st10"/>
+			<path d="M456.18 718.58 L553.84 718.58" class="st11"/>
+		</g>
+		<g id="shape69-234" v:mID="69" v:groupContext="shape" v:layerMember="4" transform="translate(439.37,-510.236)">
+			<title>Dynamic connector.69</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(f26cf345-9303-4f4a-be4f-42d2846f7367)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M-1.35 595.28 L-1.71 595.28 L-11.54 595.28" class="st15"/>
+			<path d="M-16.81 595.28 L-117.84 595.28" class="st10"/>
+			<path d="M-123.11 595.28 L-253.7 595.28 A8.50394 8.50394 -180 0 0 -262.2 603.78 L-262.2 640.3" class="st11"/>
+		</g>
+		<g id="shape70-243" v:mID="70" v:groupContext="shape" v:layerMember="4" transform="translate(552.756,-460.63)">
+			<title>Dynamic connector.70</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(3273c5de-8483-4c3d-be8e-9d20b4addb43)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M-1.35 595.28 L-1.71 595.28 L-4.45 595.28" class="st15"/>
+			<path d="M-9.72 595.28 L-110.75 595.28" class="st10"/>
+			<path d="M-116.02 595.28 L-124.92 595.28" class="st10"/>
+			<path d="M-130.2 595.28 L-211.18 595.28 A8.50394 8.50394 -180 0 0 -219.69 603.78 L-219.69 658.72" class="st11"/>
+		</g>
+		<g id="shape71-253" v:mID="71" v:groupContext="shape" v:layerMember="4" transform="translate(162.992,-524.409)">
+			<title>Dynamic connector.71</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(833084f3-3596-4ebb-ad3f-8d6e777feb65)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M1.35 595.28 L1.71 595.28 L153.27 595.28" class="st15"/>
+			<path d="M158.54 595.28 L253.7 595.28 A8.50394 8.50394 0 0 1 262.2 603.78 L262.2 796.2" class="st11"/>
+		</g>
+		<g id="shape72-261" v:mID="72" v:groupContext="shape" v:layerMember="4" transform="translate(162.992,-524.409)">
+			<title>Dynamic connector.72</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(7ac12659-c0c9-4046-b2f6-756da4a5c55d)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M1.35 595.28 L1.71 595.28 L153.27 595.28" class="st15"/>
+			<path d="M158.54 595.28 L273.74 595.28" class="st10"/>
+			<path d="M279.01 595.28 L374.17 595.28 A8.50394 8.50394 0 0 1 382.68 603.78 L382.68 869.91" class="st11"/>
+		</g>
+		<g id="shape73-270" v:mID="73" v:groupContext="shape" v:layerMember="4" transform="translate(439.37,-510.236)">
+			<title>Dynamic connector.73</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(d06138fd-59bb-43d7-a8bf-9ebfa36a0288)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M1.35 595.28 L1.71 595.28 L103.66 595.28" class="st15"/>
+			<path d="M108.94 595.28 L110.75 595.28" class="st10"/>
+			<path d="M116.02 595.28 L225.35 595.28 A8.50394 8.50394 0 0 1 233.86 603.78 L233.86 929.43" class="st11"/>
+		</g>
+		<g id="shape74-279" v:mID="74" v:groupContext="shape" v:layerMember="4" transform="translate(318.898,-538.583)">
+			<title>Dynamic connector.74</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(7c2e29e6-3e23-42ec-85e4-ea42014887b1)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M1.35 595.28 L1.71 595.28 L117.84 595.28" class="st15"/>
+			<path d="M123.11 595.28 L231.22 595.28" class="st10"/>
+			<path d="M236.49 595.28 L360 595.28 A8.50394 8.50394 0 0 1 368.5 603.78 L368.5 957.78" class="st11"/>
+		</g>
+		<g id="shape75-288" v:mID="75" v:groupContext="shape" v:layerMember="4" transform="translate(430.866,-106.299)">
+			<title>Dynamic connector.75</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(065e7e80-92ad-4a08-987f-3917777cce99)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M-1.35 595.28 L-1.71 595.28 L-10.12 595.28" class="st15"/>
+			<path d="M-15.39 595.28 L-116.42 595.28" class="st10"/>
+			<path d="M-121.69 595.28 L-223.94 595.28 A8.50394 8.50394 0 0 1 -232.44 586.77 L-232.44 305.06" class="st11"/>
+		</g>
+		<g id="shape76-297" v:mID="76" v:groupContext="shape" v:layerMember="4" transform="translate(430.866,-106.299)">
+			<title>Dynamic connector.76</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(7af81e1f-16d8-4dc5-b042-f17094996114)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M-1.35 595.28 L-1.71 595.28 L-10.12 595.28" class="st15"/>
+			<path d="M-15.39 595.28 L-96.38 595.28 A8.50394 8.50394 0 0 1 -104.88 586.77 L-104.88 373.09" class="st11"/>
+		</g>
+		<g id="shape77-305" v:mID="77" v:groupContext="shape" v:layerMember="4" transform="translate(311.811,-88.2398)">
+			<title>Dynamic connector.77</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(0b891e19-f18e-4ad2-8d50-75b14be64727)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M1.35 595.28 L1.71 595.28 L97.8 595.28 A8.50394 8.50394 -180 0 0 106.3 586.77 L106.3 428.73" class="st13"/>
+		</g>
+		<g id="shape78-312" v:mID="78" v:groupContext="shape" v:layerMember="4" transform="translate(430.866,-106.299)">
+			<title>Dynamic connector.78</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(743d3796-4e35-49db-a6d6-df50203b9ad4)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M1.35 595.28 L1.71 595.28 L106.3 595.28 A8.50394 8.50394 -180 0 0 114.8 586.77 L114.8 520.49" class="st13"/>
+		</g>
+		<g id="shape79-319" v:mID="79" v:groupContext="shape" v:layerMember="4" transform="translate(187.087,-99.2126)">
+			<title>Dynamic connector.79</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(dbce5ff3-35ab-4dee-b6a6-60f40ba72b35)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M1.35 595.28 L1.71 595.28 L122.09 595.28" class="st15"/>
+			<path d="M127.36 595.28 L228.39 595.28" class="st10"/>
+			<path d="M233.66 595.28 L241.14 595.28" class="st10"/>
+			<path d="M246.42 595.28 L357.17 595.28 A8.50394 8.50394 -180 0 0 365.67 586.77 L365.67 513.4" class="st11"/>
+		</g>
+		<g id="shape80-329" v:mID="80" v:groupContext="shape" v:layerMember="4" transform="translate(311.811,-88.2398)">
+			<title>Dynamic connector.80</title>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(7ea3f0e3-f9df-4e14-91b9-1bb248eefe61)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<path d="M1.35 595.28 L1.71 595.28 L116.42 595.28" class="st15"/>
+			<path d="M121.69 595.28 L360 595.28 A8.50394 8.50394 -180 0 0 368.5 586.77 L368.5 576.13" class="st11"/>
+		</g>
+		<g id="shape82-337" v:mID="82" v:groupContext="shape" v:layerMember="4" transform="translate(729.921,-49.6063)">
+			<title>Dynamic connector.82</title>
+			<desc>Начальник склада Готовой продукции</desc>
+			<v:custProps>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(a0fb1ad1-ae15-4fc0-918c-75baecf39566)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(e3ded6d1-6216-4340-a127-419f1f59b273)"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="7.08661" cy="552.756" width="81.43" height="27.2035"/>
+			<path d="M7.09 595.28 L7.09 537.5" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="-28.5146" y="543.156" width="71.2024" height="19.1997" class="st12"/>
+			<text x="-26.92" y="550.36" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Начальник склада <v:newlineChar/><tspan
+						x="-28.51" dy="1.2em" class="st9">Готовой продукции</tspan></text>		</g>
+		<g id="group26-345" transform="translate(144.567,-402.52)" v:mID="26" v:groupContext="group" v:layerMember="0">
+			<v:custProps>
+				<v:cp v:nameU="Linked" v:lbl="Sub-diagram ID" v:type="0" v:sortKey="3" v:ask="false" v:langID="1033" v:val="VT4()"/>
+				<v:cp v:nameU="ID" v:lbl="Process ID" v:type="0" v:sortKey="2" v:ask="false" v:langID="1033" v:val="VT4(A0)"/>
+				<v:cp v:nameU="Name" v:lbl="Process Name" v:type="0" v:sortKey="1" v:ask="false" v:langID="1033"
+						v:val="VT4(Process Name)"/>
+				<v:cp v:nameU="ID" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="0" v:cal="0" v:val="VT4(1)"/>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(0fcc76d8-9456-41a8-ace1-604ca422064a)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ShowLink" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="WHRatio" v:val="VT0(1.333333):26"/>
+				<v:ud v:nameU="CalcTxtHeight" v:val="VT0(0.75):26"/>
+				<v:ud v:nameU="Connections" v:val="VT0(1):5"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(11):26"/>
+				<v:ud v:nameU="ShowLink" v:prompt="" v:val="VT4(False)"/>
+				<v:ud v:nameU="CalcTxtHeight" v:prompt="" v:val="VT0(0.75):26"/>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(0d7ae262-aa00-449b-9a36-0f620569a69c)"/>
+			</v:userDefs>
+			<title>Activity box</title>
+			<g id="shape27-346" v:mID="27" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.27</title>
+				<rect x="0" y="538.583" width="85.0394" height="56.6929" class="st1"/>
+			</g>
+			<g id="shape28-348" v:mID="28" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.28</title>
+				<v:textBlock v:margins="rect(0,4,0,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.5197" cy="590.474" width="85.04" height="9.60356"/>
+				<text x="76.59" y="592.87" class="st8" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>1</text>			</g>
+			<g id="shape29-350" v:mID="29" v:groupContext="shape" v:layerMember="2" transform="translate(0,-9.60356)">
+				<title>Лист.29</title>
+				<desc>Приём готовой продукции и документов</desc>
+				<v:userDefs>
+					<v:ud v:nameU="TextOffset" v:val="VT0(0.78740157480315):24"/>
+					<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.5197" cy="571.731" width="85.04" height="47.0894"/>
+				<text x="14.78" y="564.53" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Приём готовой <tspan
+							x="19.72" dy="1.2em" class="st9">продукции и </tspan><tspan x="20.85" dy="1.2em" class="st9">документов</tspan></text>			</g>
+			<g id="shape30-354" v:mID="30" v:groupContext="shape" v:layerMember="2" transform="translate(76.5354,-48.189)">
+				<title>Process.15</title>
+			</g>
+			<g id="shape26-356" v:mID="26" v:groupContext="groupContent" v:layerMember="0"/>
+		</g>
+		<g id="group32-358" transform="translate(269.291,-334.488)" v:mID="32" v:groupContext="group" v:layerMember="0">
+			<v:custProps>
+				<v:cp v:nameU="Linked" v:lbl="Sub-diagram ID" v:type="0" v:sortKey="3" v:ask="false" v:langID="1033" v:val="VT4()"/>
+				<v:cp v:nameU="ID" v:lbl="Process ID" v:type="0" v:sortKey="2" v:ask="false" v:langID="1033" v:val="VT4(A0)"/>
+				<v:cp v:nameU="Name" v:lbl="Process Name" v:type="0" v:sortKey="1" v:ask="false" v:langID="1033"
+						v:val="VT4(Process Name)"/>
+				<v:cp v:nameU="ID" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="0" v:cal="0" v:val="VT4(2)"/>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(d4de2c74-cee0-437b-93b7-f04f58a766f6)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ShowLink" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="WHRatio" v:val="VT0(1.333333):26"/>
+				<v:ud v:nameU="CalcTxtHeight" v:val="VT0(0.75):26"/>
+				<v:ud v:nameU="Connections" v:val="VT0(1):5"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(11):26"/>
+				<v:ud v:nameU="ShowLink" v:prompt="" v:val="VT4(False)"/>
+				<v:ud v:nameU="CalcTxtHeight" v:prompt="" v:val="VT0(0.75):26"/>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(0d7ae262-aa00-449b-9a36-0f620569a69c)"/>
+			</v:userDefs>
+			<title>Activity box.32</title>
+			<g id="shape33-359" v:mID="33" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.33</title>
+				<rect x="0" y="538.583" width="85.0394" height="56.6929" class="st1"/>
+			</g>
+			<g id="shape34-361" v:mID="34" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.34</title>
+				<v:textBlock v:margins="rect(0,4,0,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.5197" cy="590.474" width="85.04" height="9.60356"/>
+				<text x="76.59" y="592.87" class="st8" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>2</text>			</g>
+			<g id="shape35-363" v:mID="35" v:groupContext="shape" v:layerMember="2" transform="translate(0,-9.60356)">
+				<title>Лист.35</title>
+				<desc>Проверка качества и соответствия стандартам</desc>
+				<v:userDefs>
+					<v:ud v:nameU="TextOffset" v:val="VT0(0.78740157480315):24"/>
+					<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.5197" cy="571.731" width="85.04" height="47.0894"/>
+				<text x="7.07" y="564.53" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Проверка качества <tspan
+							x="14.35" dy="1.2em" class="st9">и соответствия </tspan><tspan x="20.66" dy="1.2em" class="st9">стандартам</tspan></text>			</g>
+			<g id="shape36-367" v:mID="36" v:groupContext="shape" v:layerMember="2" transform="translate(76.5354,-48.189)">
+				<title>Process.15</title>
+			</g>
+			<g id="shape32-369" v:mID="32" v:groupContext="groupContent" v:layerMember="0"/>
+		</g>
+		<g id="group37-371" transform="translate(388.346,-260.787)" v:mID="37" v:groupContext="group" v:layerMember="0">
+			<v:custProps>
+				<v:cp v:nameU="Linked" v:lbl="Sub-diagram ID" v:type="0" v:sortKey="3" v:ask="false" v:langID="1033" v:val="VT4()"/>
+				<v:cp v:nameU="ID" v:lbl="Process ID" v:type="0" v:sortKey="2" v:ask="false" v:langID="1033" v:val="VT4(A0)"/>
+				<v:cp v:nameU="Name" v:lbl="Process Name" v:type="0" v:sortKey="1" v:ask="false" v:langID="1033"
+						v:val="VT4(Process Name)"/>
+				<v:cp v:nameU="ID" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="0" v:cal="0" v:val="VT4(3)"/>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(a7f26d58-9db3-48d7-b760-28f782b8edcf)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ShowLink" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="WHRatio" v:val="VT0(1.333333):26"/>
+				<v:ud v:nameU="CalcTxtHeight" v:val="VT0(0.75):26"/>
+				<v:ud v:nameU="Connections" v:val="VT0(1):5"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(11):26"/>
+				<v:ud v:nameU="ShowLink" v:prompt="" v:val="VT4(False)"/>
+				<v:ud v:nameU="CalcTxtHeight" v:prompt="" v:val="VT0(0.75):26"/>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(0d7ae262-aa00-449b-9a36-0f620569a69c)"/>
+			</v:userDefs>
+			<title>Activity box.37</title>
+			<g id="shape38-372" v:mID="38" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.38</title>
+				<rect x="0" y="538.583" width="85.0394" height="56.6929" class="st1"/>
+			</g>
+			<g id="shape39-374" v:mID="39" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.39</title>
+				<v:textBlock v:margins="rect(0,4,0,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.5197" cy="590.474" width="85.04" height="9.60356"/>
+				<text x="76.59" y="592.87" class="st8" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>3</text>			</g>
+			<g id="shape40-376" v:mID="40" v:groupContext="shape" v:layerMember="2" transform="translate(0,-9.60356)">
+				<title>Лист.40</title>
+				<desc>Ввод данных и оформление записей в WMS</desc>
+				<v:userDefs>
+					<v:ud v:nameU="TextOffset" v:val="VT0(0.78740157480315):24"/>
+					<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.5197" cy="571.731" width="85.04" height="47.0894"/>
+				<text x="14.86" y="564.53" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Ввод данных и <tspan
+							x="18.58" dy="1.2em" class="st9">оформление </tspan><tspan x="13.48" dy="1.2em" class="st9">записей в </tspan>WMS</text>			</g>
+			<g id="shape41-380" v:mID="41" v:groupContext="shape" v:layerMember="2" transform="translate(76.5354,-48.189)">
+				<title>Process.15</title>
+			</g>
+			<g id="shape37-382" v:mID="37" v:groupContext="groupContent" v:layerMember="0"/>
+		</g>
+		<g id="group42-384" transform="translate(510.236,-187.087)" v:mID="42" v:groupContext="group" v:layerMember="0">
+			<v:custProps>
+				<v:cp v:nameU="Linked" v:lbl="Sub-diagram ID" v:type="0" v:sortKey="3" v:ask="false" v:langID="1033" v:val="VT4()"/>
+				<v:cp v:nameU="ID" v:lbl="Process ID" v:type="0" v:sortKey="2" v:ask="false" v:langID="1033" v:val="VT4(A0)"/>
+				<v:cp v:nameU="Name" v:lbl="Process Name" v:type="0" v:sortKey="1" v:ask="false" v:langID="1033"
+						v:val="VT4(Process Name)"/>
+				<v:cp v:nameU="ID" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="0" v:cal="0" v:val="VT4(4)"/>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(129f940c-e859-4f72-8e8d-fc99cf15fd11)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ShowLink" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="WHRatio" v:val="VT0(1.333333):26"/>
+				<v:ud v:nameU="CalcTxtHeight" v:val="VT0(0.75):26"/>
+				<v:ud v:nameU="Connections" v:val="VT0(1):5"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(11):26"/>
+				<v:ud v:nameU="ShowLink" v:prompt="" v:val="VT4(False)"/>
+				<v:ud v:nameU="CalcTxtHeight" v:prompt="" v:val="VT0(0.75):26"/>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(0d7ae262-aa00-449b-9a36-0f620569a69c)"/>
+			</v:userDefs>
+			<title>Activity box.42</title>
+			<g id="shape43-385" v:mID="43" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.43</title>
+				<rect x="0" y="538.583" width="85.0394" height="56.6929" class="st1"/>
+			</g>
+			<g id="shape44-387" v:mID="44" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.44</title>
+				<v:textBlock v:margins="rect(0,4,0,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.5197" cy="590.474" width="85.04" height="9.60356"/>
+				<text x="76.59" y="592.87" class="st8" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>4</text>			</g>
+			<g id="shape45-389" v:mID="45" v:groupContext="shape" v:layerMember="2" transform="translate(0,-9.60356)">
+				<title>Лист.45</title>
+				<desc>Размещение и хранение готовой продукции</desc>
+				<v:userDefs>
+					<v:ud v:nameU="TextOffset" v:val="VT0(0.78740157480315):24"/>
+					<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.5197" cy="571.731" width="85.04" height="47.0894"/>
+				<text x="15.29" y="564.53" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Размещение и <tspan
+							x="9.53" dy="1.2em" class="st9">хранение готовой </tspan><tspan x="23.06" dy="1.2em" class="st9">продукции</tspan></text>			</g>
+			<g id="shape46-393" v:mID="46" v:groupContext="shape" v:layerMember="2" transform="translate(76.5354,-48.189)">
+				<title>Process.15</title>
+			</g>
+			<g id="shape42-395" v:mID="42" v:groupContext="groupContent" v:layerMember="0"/>
+		</g>
+		<g id="group47-397" transform="translate(659.055,-113.386)" v:mID="47" v:groupContext="group" v:layerMember="0">
+			<v:custProps>
+				<v:cp v:nameU="Linked" v:lbl="Sub-diagram ID" v:type="0" v:sortKey="3" v:ask="false" v:langID="1033" v:val="VT4()"/>
+				<v:cp v:nameU="ID" v:lbl="Process ID" v:type="0" v:sortKey="2" v:ask="false" v:langID="1033" v:val="VT4(A0)"/>
+				<v:cp v:nameU="Name" v:lbl="Process Name" v:type="0" v:sortKey="1" v:ask="false" v:langID="1033"
+						v:val="VT4(Process Name)"/>
+				<v:cp v:nameU="ID" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="0" v:cal="0" v:val="VT4(5)"/>
+				<v:cp v:nameU="ByteGuid" v:lbl="" v:prompt="" v:type="0" v:format="" v:sortKey="" v:invis="false" v:ask="false"
+						v:langID="1033" v:cal="0" v:val="VT4(ac9300e9-1f4b-4907-98d9-72c55aac8839)"/>
+			</v:custProps>
+			<v:userDefs>
+				<v:ud v:nameU="ShowLink" v:prompt="" v:val="VT0(0):5"/>
+				<v:ud v:nameU="WHRatio" v:val="VT0(1.333333):26"/>
+				<v:ud v:nameU="CalcTxtHeight" v:val="VT0(0.75):26"/>
+				<v:ud v:nameU="Connections" v:val="VT0(1):5"/>
+				<v:ud v:nameU="visVersion" v:val="VT0(11):26"/>
+				<v:ud v:nameU="ShowLink" v:prompt="" v:val="VT4(False)"/>
+				<v:ud v:nameU="CalcTxtHeight" v:prompt="" v:val="VT0(0.75):26"/>
+				<v:ud v:nameU="ByteStyleGuid" v:prompt="" v:val="VT4(0d7ae262-aa00-449b-9a36-0f620569a69c)"/>
+			</v:userDefs>
+			<title>Activity box.47</title>
+			<g id="shape48-398" v:mID="48" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.48</title>
+				<rect x="0" y="538.583" width="85.0394" height="56.6929" class="st1"/>
+			</g>
+			<g id="shape49-400" v:mID="49" v:groupContext="shape" v:layerMember="2">
+				<title>Лист.49</title>
+				<v:textBlock v:margins="rect(0,4,0,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.5197" cy="590.474" width="85.04" height="9.60356"/>
+				<text x="76.59" y="592.87" class="st8" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>5</text>			</g>
+			<g id="shape50-402" v:mID="50" v:groupContext="shape" v:layerMember="2" transform="translate(0,-9.60356)">
+				<title>Лист.50</title>
+				<desc>Формирование отчётов и передача данных</desc>
+				<v:userDefs>
+					<v:ud v:nameU="TextOffset" v:val="VT0(0.78740157480315):24"/>
+					<v:ud v:nameU="AntiScale" v:val="VT0(1):26"/>
+				</v:userDefs>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+				<v:textRect cx="42.5197" cy="571.731" width="85.04" height="47.0894"/>
+				<text x="14.58" y="564.53" class="st8" v:langID="1049"><v:paragraph v:horizAlign="1"/><v:tabList/>Формирование <tspan
+							x="5.81" dy="1.2em" class="st9">отчётов и передача </tspan><tspan x="28.67" dy="1.2em" class="st9">данных</tspan></text>			</g>
+			<g id="shape51-406" v:mID="51" v:groupContext="shape" v:layerMember="2" transform="translate(76.5354,-48.189)">
+				<title>Process.15</title>
+			</g>
+			<g id="shape47-408" v:mID="47" v:groupContext="groupContent" v:layerMember="0"/>
+		</g>
+	</g>
+</svg>

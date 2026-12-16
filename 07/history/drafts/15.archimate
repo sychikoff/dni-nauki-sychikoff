@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<archimate:model xmlns:archimate="http://www.archimatetool.com/archimate" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+name="SIBUR AS-IS Architecture" id="sibur.model">
+
+<folder name="Views" id="views" type="diagrams">
+  <element xsi:type="archimate:DiagramModel" id="view1" name="AS-IS Enterprise Architecture"/>
+</folder>
+
+<folder name="Elements" id="elements" type="elements">
+
+  <folder name="Business" id="business" type="elements">
+    <element xsi:type="archimate:BusinessFunction" id="bf1" name="Основные процессы"/>
+    <element xsi:type="archimate:BusinessFunction" id="bf2" name="Вспомогательные процессы"/>
+    <element xsi:type="archimate:BusinessFunction" id="bf3" name="Процессы управления и развития"/>
+    <element xsi:type="archimate:BusinessService" id="bs1" name="Управление качеством"/>
+    <element xsi:type="archimate:BusinessService" id="bs2" name="Производственные сервисы"/>
+    <element xsi:type="archimate:BusinessService" id="bs3" name="Складская логистика"/>
+    <element xsi:type="archimate:BusinessService" id="bs4" name="Аналитика и отчетность"/>
+  </folder>
+
+  <folder name="Application" id="application" type="elements">
+    <element xsi:type="archimate:ApplicationComponent" id="app1" name="ERP"/>
+    <element xsi:type="archimate:ApplicationComponent" id="app2" name="WMS"/>
+    <element xsi:type="archimate:ApplicationComponent" id="app3" name="LIMS"/>
+    <element xsi:type="archimate:ApplicationComponent" id="app4" name="Docsvision"/>
+    <element xsi:type="archimate:ApplicationComponent" id="app5" name="PI System"/>
+    <element xsi:type="archimate:ApplicationComponent" id="app6" name="DataBriz"/>
+    <element xsi:type="archimate:ApplicationComponent" id="app7" name="Infor EAM"/>
+  </folder>
+
+  <folder name="Technology" id="technology" type="elements">
+    <element xsi:type="archimate:Node" id="t1" name="Серверная инфраструктура"/>
+    <element xsi:type="archimate:Node" id="t2" name="Рабочие станции"/>
+    <element xsi:type="archimate:Node" id="t3" name="Базы данных"/>
+    <element xsi:type="archimate:Node" id="t4" name="Сетевое оборудование"/>
+    <element xsi:type="archimate:Node" id="t5" name="Firewall"/>
+  </folder>
+
+</folder>
+
+</archimate:model>

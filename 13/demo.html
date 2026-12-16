@@ -1,0 +1,91 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Проверка приёмки ПСВ</title>
+<style>
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;color:#102a4a;max-width:1180px;background:#fff;margin:auto;padding:3vh 4vw}header{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:#185bc2}h1{font-size:clamp(26px,3.3vw,46px);margin:3vh 0 1.5vh;letter-spacing:-.04em}p{font-size:clamp(16px,1.5vw,22px);line-height:1.4;margin:1vh 0}nav{display:flex;flex-wrap:wrap;gap:10px;margin:3vh 0}button{border:solid 1px #a3b4c8;font:600 17px Arial,sans-serif;cursor:pointer;padding:12px 17px;color:#0d3671;background:#fff;border-radius:6px}button:first-child{color:white;border-color:#064dcc;background:#064dcc}button:focus-visible,button:hover{outline:3px solid #2aaabe}button:disabled{opacity:.5;cursor:default}#v{color:#1357b7;font-weight:bold}#main{padding:2vh 0}table{border-collapse:collapse;width:100%;font-size:clamp(15px,1.55vw,21px)}td,th{text-align:left;padding:1.35vh 12px;border-bottom:1px solid #dde3ec}th{background:#102a4a;color:white} .good{color:#007264;font-weight:700}.warn{color:#a4441e;font-weight:700}footer{font-size:15px;color:#496079;line-height:1.4;margin-top:1.5vh}#h{min-height:3.5em}#f{color:#0b665e;font-weight:700}article{overflow:auto}#info{font-weight:bold;font-size:clamp(18px,2vw,26px)}@media(max-width:700px){body{padding:10px}header{font-size:13px}td,th{padding:8px}button{font-size:15px}}
+</style>
+<header><span>НИТУ МИСИС / Дни науки</span><span>Локальный прототип</span></header>
+<h1>Приёмка пяти паллет ПСВ</h1><p>Поставка № 17. Система ждёт допуск ОТК и подтверждение адреса каждой паллеты.</p>
+<nav><button id="next">Следующее событие</button><button id="finish">Завершить поставку</button><button id="test">Проверить 8 сценариев</button><button id="reset">Сначала</button></nav>
+<section id="h" aria-live="polite"><p id="info"></p><p id="v"></p></section>
+<article id="main"></article><p id="f"></p><footer>Учебный пример с вымышленными кодами. Порог давности сигнала для теста составляет 60 с. Данные хранятся только в памяти этой страницы. Подключения к 1С, ZIIoT и оборудованию нет.</footer>
+<script>
+function newReceipt(){
+ const records=new Map(),log=new Map();
+ let closed=false;
+ function apply(key,kind,pallet,code='',delay=0){
+  const token=JSON.stringify([kind,pallet,code,delay]);
+  if(log.has(key))return log.get(key)===token?'Повтор без записи':'Конфликт номера события';
+  log.set(key,token);
+  if(closed)return 'Поставка закрыта';
+  if(kind==='close'){
+   if(records.size!==5||[...records.values()].some(x=>x.state!=='Размещена'))return 'Закрытие запрещено';
+   closed=true;return 'Поставка закрыта';
+  }
+  if(!Number.isInteger(pallet)||pallet<1||pallet>5)return 'Чужая паллета';
+  let item=records.get(pallet);
+  if(kind==='scan'){
+   if(delay>60)return 'Проверить вручную';
+   if(item)return 'Паллета уже есть';
+   item={id:pallet,cell:'A-0'+pallet,state:'Ожидает ОТК'};records.set(pallet,item);return 'Ожидает ОТК';
+  }
+  if(!item)return 'Нет регистрации';
+  if(kind==='qc'){
+   if(item.state!=='Ожидает ОТК')return 'Повторное решение запрещено';
+   item.state=code==='OK'?'Допущена':'Карантин';
+   return item.state;
+  }
+  if(kind==='put'){
+   if(item.state==='Размещена')return 'Уже размещена';
+   if(item.state!=='Допущена')return 'Нет допуска ОТК';
+   if(code!==item.cell)return 'Другой адрес';
+   item.state='Размещена';return item.state;
+  }
+  return 'Тип не поддержан';
+ }
+ function history(){return Array.from({length:5},(_,i)=>records.get(i+1)||{id:i+1,state:'План',cell:'A-0'+(i+1)})}
+ return {apply,history,count:()=>history().filter(x=>x.state==='Размещена').length,closed:()=>closed};
+}
+const seq=[
+ [['01','scan',1],'Ожидает ОТК','Пост прочитал код П-01'],
+ [['02','put',1,'A-01'],'Нет допуска ОТК','Водитель начал размещение до контроля'],
+ [['03','qc',1,'OK'],'Допущена','ОТК подтвердил качество'],
+ [['04','put',1,'A-02'],'Другой адрес','ТСД считал ячейку A-02 вместо A-01'],
+ [['05','put',1,'A-01'],'Размещена','ТСД подтвердил правильный адрес A-01'],
+ [['05','put',1,'A-01'],'Повтор без записи','Адаптер снова прислал событие 05'],
+ [['06','close',0],'Закрытие запрещено','Попытка закрыть поставку с одной паллетой из пяти']
+];
+function cases(){
+ function result(steps){let m=newReceipt();let last;for(let args of steps)last=m.apply(...args);return [last,m.count(),m.closed()]}
+ let all=Array.from({length:5},(_,i)=>[['s'+i,'scan',i+1],['q'+i,'qc',i+1,'OK'],['p'+i,'put',i+1,'A-0'+(i+1)]]).flat();
+ let checks=[
+ ['Штатное закрытие',all.concat([['end','close',0]]),'Поставка закрыта',5,true],
+ ['До ОТК',seq.slice(0,2).map(x=>x[0]),'Нет допуска ОТК',0,false],
+ ['Чужая ячейка',seq.slice(0,4).map(x=>x[0]),'Другой адрес',0,false],
+ ['Дубль события',seq.slice(0,6).map(x=>x[0]),'Повтор без записи',1,false],
+ ['Неполная поставка',seq.map(x=>x[0]),'Закрытие запрещено',1,false],
+ ['Карантин',[['s','scan',1],['q','qc',1,'HOLD'],['p','put',1,'A-01']],'Нет допуска ОТК',0,false],
+ ['Устаревшие данные',[['s','scan',1,'',61]],'Проверить вручную',0,false],
+ ['Повтор с другим адресом',all.slice(0,3).concat([['p0','put',1,'A-03']]),'Конфликт номера события',1,false]
+ ];
+ return checks.map(([name,steps,msg,n,end])=>{let r=result(steps);return {name,expected:msg,actual:r[0],count:r[1],pass:r[0]===msg&&r[1]===n&&r[2]===end}})
+}
+const $=id=>document.getElementById(id);
+let m,step;
+function table(labels,rows){$('main').innerHTML='<table><thead><tr>'+labels.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function render(a,b){
+ $('info').textContent=a;$('v').textContent=b;
+ table(['Паллета','Плановый адрес','Статус','Число размещений'],m.history().map(o=>['П-0'+o.id,o.cell,o.state==='Размещена'?'<span class="good">'+o.state+'</span>':o.state,Number(o.state==='Размещена')]));
+ $('f').textContent='Размещено '+m.count()+' из 5. '+(m.closed()?'Поставка закрыта.':'Поставка открыта.');
+ $('next').disabled=step>=seq.length||m.closed();$('finish').disabled=m.closed()
+}
+function reset(){m=newReceipt();step=0;render('План поступил из ERP','Все пять паллет ожидают регистрации на посту.')}
+$('next').onclick=()=>{if(step>=seq.length)return;let [args,,title]=seq[step++];render('Шаг '+step+' из 7. '+title,m.apply(...args))};
+$('finish').onclick=()=>{for(let o of m.history()){
+ if(o.state==='План')m.apply('s'+o.id,'scan',o.id);
+ if(o.state==='План'||o.state==='Ожидает ОТК')m.apply('q'+o.id,'qc',o.id,'OK');
+ if(o.state!=='Размещена')m.apply('p'+o.id,'put',o.id,o.cell)
+}render('ОТК и водители подтвердили оставшиеся паллеты',m.apply('end','close',0))};
+$('reset').onclick=reset;$('test').onclick=()=>{let zz=cases();$('info').textContent='Автономная проверка правил приёмки';$('v').textContent='Успешно пройдено '+zz.filter(o=>o.pass).length+' из '+zz.length;
+ table(['Сценарий','Ответ прототипа','Размещено','Проверка'],zz.map(o=>[o.name,o.actual,o.count,o.pass?'<span class="good">Пройдена</span>':'<span class="warn">Ошибка</span>']));
+ $('f').textContent='Каждый тест запускается с новой поставкой. Для показа по шагам нажмите «Сначала».';$('next').disabled=true;$('finish').disabled=true};reset()
+</script></html>

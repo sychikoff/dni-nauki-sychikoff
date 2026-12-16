@@ -1,0 +1,842 @@
+[
+  {
+    "load": 300,
+    "stage": "AS-IS",
+    "reg": null,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1800,
+    "checks": 9000,
+    "mean": "47:37",
+    "p95": "47:39",
+    "over60": 0,
+    "same": 1800,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 300,
+    "stage": "Пост 90",
+    "reg": 90,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1800,
+    "checks": 9000,
+    "mean": "42:50",
+    "p95": "42:50",
+    "over60": 0,
+    "same": 1800,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 300,
+    "stage": "Базовый пост",
+    "reg": 60,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1800,
+    "checks": 9000,
+    "mean": "42:20",
+    "p95": "42:20",
+    "over60": 0,
+    "same": 1800,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 300,
+    "stage": "Пост и сверка",
+    "reg": 60,
+    "putaway": 255,
+    "close": 60,
+    "groups": 1800,
+    "checks": 9000,
+    "mean": "40:20",
+    "p95": "40:20",
+    "over60": 0,
+    "same": 1800,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 300,
+    "stage": "Быстрый пост и сверка",
+    "reg": 30,
+    "putaway": 255,
+    "close": 60,
+    "groups": 1800,
+    "checks": 9000,
+    "mean": "39:50",
+    "p95": "39:50",
+    "over60": 0,
+    "same": 1800,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 300,
+    "stage": "Полный",
+    "reg": 30,
+    "putaway": 175,
+    "close": 60,
+    "groups": 1800,
+    "checks": 9000,
+    "mean": "35:00",
+    "p95": "35:00",
+    "over60": 0,
+    "same": 1800,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 310,
+    "stage": "AS-IS",
+    "reg": null,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1860,
+    "checks": 9300,
+    "mean": "46:52",
+    "p95": "46:53",
+    "over60": 0,
+    "same": 1860,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 310,
+    "stage": "Пост 90",
+    "reg": 90,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1860,
+    "checks": 9300,
+    "mean": "42:50",
+    "p95": "42:50",
+    "over60": 0,
+    "same": 1860,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 310,
+    "stage": "Базовый пост",
+    "reg": 60,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1860,
+    "checks": 9300,
+    "mean": "42:20",
+    "p95": "42:20",
+    "over60": 0,
+    "same": 1860,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 310,
+    "stage": "Пост и сверка",
+    "reg": 60,
+    "putaway": 255,
+    "close": 60,
+    "groups": 1860,
+    "checks": 9300,
+    "mean": "40:20",
+    "p95": "40:20",
+    "over60": 0,
+    "same": 1860,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 310,
+    "stage": "Быстрый пост и сверка",
+    "reg": 30,
+    "putaway": 255,
+    "close": 60,
+    "groups": 1860,
+    "checks": 9300,
+    "mean": "39:50",
+    "p95": "39:50",
+    "over60": 0,
+    "same": 1860,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 310,
+    "stage": "Полный",
+    "reg": 30,
+    "putaway": 175,
+    "close": 60,
+    "groups": 1860,
+    "checks": 9300,
+    "mean": "35:00",
+    "p95": "35:00",
+    "over60": 0,
+    "same": 1860,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 320,
+    "stage": "AS-IS",
+    "reg": null,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1920,
+    "checks": 9600,
+    "mean": "55:54",
+    "p95": "64:20",
+    "over60": 540,
+    "same": 1920,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 320,
+    "stage": "Пост 90",
+    "reg": 90,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1920,
+    "checks": 9600,
+    "mean": "42:50",
+    "p95": "42:50",
+    "over60": 0,
+    "same": 1920,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 320,
+    "stage": "Базовый пост",
+    "reg": 60,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1920,
+    "checks": 9600,
+    "mean": "42:20",
+    "p95": "42:20",
+    "over60": 0,
+    "same": 1920,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 320,
+    "stage": "Пост и сверка",
+    "reg": 60,
+    "putaway": 255,
+    "close": 60,
+    "groups": 1920,
+    "checks": 9600,
+    "mean": "40:20",
+    "p95": "40:20",
+    "over60": 0,
+    "same": 1920,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 320,
+    "stage": "Быстрый пост и сверка",
+    "reg": 30,
+    "putaway": 255,
+    "close": 60,
+    "groups": 1920,
+    "checks": 9600,
+    "mean": "39:50",
+    "p95": "39:50",
+    "over60": 0,
+    "same": 1920,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 320,
+    "stage": "Полный",
+    "reg": 30,
+    "putaway": 175,
+    "close": 60,
+    "groups": 1920,
+    "checks": 9600,
+    "mean": "35:00",
+    "p95": "35:00",
+    "over60": 0,
+    "same": 1920,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 325,
+    "stage": "AS-IS",
+    "reg": null,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1950,
+    "checks": 9750,
+    "mean": "99:44",
+    "p95": "133:07",
+    "over60": 1892,
+    "same": 1835,
+    "miss": 115,
+    "backlog": [
+      2,
+      4,
+      5
+    ],
+    "stable": true
+  },
+  {
+    "load": 325,
+    "stage": "Пост 90",
+    "reg": 90,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1950,
+    "checks": 9750,
+    "mean": "42:50",
+    "p95": "42:50",
+    "over60": 0,
+    "same": 1950,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 325,
+    "stage": "Базовый пост",
+    "reg": 60,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1950,
+    "checks": 9750,
+    "mean": "42:20",
+    "p95": "42:20",
+    "over60": 0,
+    "same": 1950,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 325,
+    "stage": "Пост и сверка",
+    "reg": 60,
+    "putaway": 255,
+    "close": 60,
+    "groups": 1950,
+    "checks": 9750,
+    "mean": "40:20",
+    "p95": "40:20",
+    "over60": 0,
+    "same": 1950,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 325,
+    "stage": "Быстрый пост и сверка",
+    "reg": 30,
+    "putaway": 255,
+    "close": 60,
+    "groups": 1950,
+    "checks": 9750,
+    "mean": "39:50",
+    "p95": "39:50",
+    "over60": 0,
+    "same": 1950,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 325,
+    "stage": "Полный",
+    "reg": 30,
+    "putaway": 175,
+    "close": 60,
+    "groups": 1950,
+    "checks": 9750,
+    "mean": "35:00",
+    "p95": "35:00",
+    "over60": 0,
+    "same": 1950,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 330,
+    "stage": "AS-IS",
+    "reg": null,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1980,
+    "checks": 9900,
+    "mean": "725:10",
+    "p95": "1260:13",
+    "over60": 1980,
+    "same": 1002,
+    "miss": 978,
+    "backlog": [
+      5,
+      32,
+      59
+    ],
+    "stable": false
+  },
+  {
+    "load": 330,
+    "stage": "Пост 90",
+    "reg": 90,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1980,
+    "checks": 9900,
+    "mean": "42:50",
+    "p95": "42:50",
+    "over60": 0,
+    "same": 1980,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 330,
+    "stage": "Базовый пост",
+    "reg": 60,
+    "putaway": 255,
+    "close": 180,
+    "groups": 1980,
+    "checks": 9900,
+    "mean": "42:20",
+    "p95": "42:20",
+    "over60": 0,
+    "same": 1980,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 330,
+    "stage": "Пост и сверка",
+    "reg": 60,
+    "putaway": 255,
+    "close": 60,
+    "groups": 1980,
+    "checks": 9900,
+    "mean": "40:20",
+    "p95": "40:20",
+    "over60": 0,
+    "same": 1980,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 330,
+    "stage": "Быстрый пост и сверка",
+    "reg": 30,
+    "putaway": 255,
+    "close": 60,
+    "groups": 1980,
+    "checks": 9900,
+    "mean": "39:50",
+    "p95": "39:50",
+    "over60": 0,
+    "same": 1980,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 330,
+    "stage": "Полный",
+    "reg": 30,
+    "putaway": 175,
+    "close": 60,
+    "groups": 1980,
+    "checks": 9900,
+    "mean": "35:00",
+    "p95": "35:00",
+    "over60": 0,
+    "same": 1980,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 335,
+    "stage": "AS-IS",
+    "reg": null,
+    "putaway": 255,
+    "close": 180,
+    "groups": 2010,
+    "checks": 10050,
+    "mean": "1351:16",
+    "p95": "2401:28",
+    "over60": 2010,
+    "same": 493,
+    "miss": 1517,
+    "backlog": [
+      6,
+      59,
+      112
+    ],
+    "stable": false
+  },
+  {
+    "load": 335,
+    "stage": "Пост 90",
+    "reg": 90,
+    "putaway": 255,
+    "close": 180,
+    "groups": 2010,
+    "checks": 10050,
+    "mean": "52:10",
+    "p95": "59:47",
+    "over60": 90,
+    "same": 1980,
+    "miss": 30,
+    "backlog": [
+      1,
+      1,
+      1
+    ],
+    "stable": true
+  },
+  {
+    "load": 335,
+    "stage": "Базовый пост",
+    "reg": 60,
+    "putaway": 255,
+    "close": 180,
+    "groups": 2010,
+    "checks": 10050,
+    "mean": "52:38",
+    "p95": "61:05",
+    "over60": 165,
+    "same": 1980,
+    "miss": 30,
+    "backlog": [
+      1,
+      1,
+      1
+    ],
+    "stable": true
+  },
+  {
+    "load": 335,
+    "stage": "Пост и сверка",
+    "reg": 60,
+    "putaway": 255,
+    "close": 60,
+    "groups": 2010,
+    "checks": 10050,
+    "mean": "49:38",
+    "p95": "57:34",
+    "over60": 0,
+    "same": 1980,
+    "miss": 30,
+    "backlog": [
+      1,
+      1,
+      1
+    ],
+    "stable": true
+  },
+  {
+    "load": 335,
+    "stage": "Быстрый пост и сверка",
+    "reg": 30,
+    "putaway": 255,
+    "close": 60,
+    "groups": 2010,
+    "checks": 10050,
+    "mean": "49:07",
+    "p95": "57:04",
+    "over60": 0,
+    "same": 1980,
+    "miss": 30,
+    "backlog": [
+      1,
+      1,
+      1
+    ],
+    "stable": true
+  },
+  {
+    "load": 335,
+    "stage": "Полный",
+    "reg": 30,
+    "putaway": 175,
+    "close": 60,
+    "groups": 2010,
+    "checks": 10050,
+    "mean": "35:26",
+    "p95": "35:29",
+    "over60": 0,
+    "same": 2010,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  },
+  {
+    "load": 340,
+    "stage": "AS-IS",
+    "reg": null,
+    "putaway": 255,
+    "close": 180,
+    "groups": 2040,
+    "checks": 10200,
+    "mean": "1978:11",
+    "p95": "3509:48",
+    "over60": 2040,
+    "same": 315,
+    "miss": 1725,
+    "backlog": [
+      8,
+      86,
+      166
+    ],
+    "stable": false
+  },
+  {
+    "load": 340,
+    "stage": "Пост 90",
+    "reg": 90,
+    "putaway": 255,
+    "close": 180,
+    "groups": 2040,
+    "checks": 10200,
+    "mean": "139:58",
+    "p95": "210:12",
+    "over60": 2001,
+    "same": 1878,
+    "miss": 162,
+    "backlog": [
+      2,
+      5,
+      9
+    ],
+    "stable": false
+  },
+  {
+    "load": 340,
+    "stage": "Базовый пост",
+    "reg": 60,
+    "putaway": 255,
+    "close": 180,
+    "groups": 2040,
+    "checks": 10200,
+    "mean": "139:19",
+    "p95": "209:42",
+    "over60": 1999,
+    "same": 1879,
+    "miss": 161,
+    "backlog": [
+      2,
+      5,
+      9
+    ],
+    "stable": false
+  },
+  {
+    "load": 340,
+    "stage": "Пост и сверка",
+    "reg": 60,
+    "putaway": 255,
+    "close": 60,
+    "groups": 2040,
+    "checks": 10200,
+    "mean": "137:19",
+    "p95": "207:42",
+    "over60": 1988,
+    "same": 1881,
+    "miss": 159,
+    "backlog": [
+      2,
+      5,
+      9
+    ],
+    "stable": false
+  },
+  {
+    "load": 340,
+    "stage": "Быстрый пост и сверка",
+    "reg": 30,
+    "putaway": 255,
+    "close": 60,
+    "groups": 2040,
+    "checks": 10200,
+    "mean": "136:44",
+    "p95": "207:11",
+    "over60": 1985,
+    "same": 1883,
+    "miss": 157,
+    "backlog": [
+      2,
+      5,
+      9
+    ],
+    "stable": false
+  },
+  {
+    "load": 340,
+    "stage": "Полный",
+    "reg": 30,
+    "putaway": 175,
+    "close": 60,
+    "groups": 2040,
+    "checks": 10200,
+    "mean": "35:10",
+    "p95": "35:11",
+    "over60": 0,
+    "same": 2040,
+    "miss": 0,
+    "backlog": [
+      0,
+      0,
+      0
+    ],
+    "stable": true
+  }
+]

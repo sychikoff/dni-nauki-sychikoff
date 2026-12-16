@@ -1,0 +1,674 @@
+<?xml version='1.0' encoding='utf-8'?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" targetNamespace="urn:knir3:psv:1" id="PSV">
+  <bpmn:process id="Process_C" name="Приёмка и размещение ПСВ на складе TO-BE (1С WMS, ZIIoT и ИИ ETA) v1" isExecutable="false">
+    <bpmn:documentation>Один экземпляр на поставку. Окна непрерывны. Диаграмма ПСВ 01 содержит детализацию. Условия эксперимента - пять успешных подтверждений без инцидентов. Подготовка и отгрузка вне P25. GUID БС 8d682665-90be-569b-ba31-10a4e89e9e43</bpmn:documentation>
+    <bpmn:laneSet id="C_Lanes">
+      <bpmn:lane id="C_U0" name="1С:WMS">
+        <bpmn:flowNodeRef>C_start</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_open</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_fork</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="C_U1" name="Выпуск паллет">
+        <bpmn:flowNodeRef>C_W1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_W2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_W3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_W4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_W5</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="C_U2" name="Погрузчики">
+        <bpmn:flowNodeRef>C_F1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_F2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_F3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_F4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_F5</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="C_U3" name="Приёмщик и пост">
+        <bpmn:flowNodeRef>C_R1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_R2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_R3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_R4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_R5</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="C_U4" name="Погрузчики">
+        <bpmn:flowNodeRef>C_M1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_M2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_M3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_M4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_M5</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="C_U5" name="ОТК">
+        <bpmn:flowNodeRef>C_C1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_C2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_C3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_C4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_C5</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="C_U6" name="1С:WMS">
+        <bpmn:flowNodeRef>C_S1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_S2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_S3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_S4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_S5</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="C_U7" name="Штабелёр">
+        <bpmn:flowNodeRef>C_D1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_D2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_D3</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_D4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_D5</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="C_U8" name="Приёмщик">
+        <bpmn:flowNodeRef>C_join</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_Q</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>C_end</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="C_start" name="Первая паллета поставки выпущена">
+      <bpmn:documentation> GUID БС 3f232b34-e3c4-579d-a3d6-be64ac9cb8b7</bpmn:documentation>
+      <bpmn:outgoing>C_L1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="C_open" name="Открыть пять позиций">
+      <bpmn:documentation>Мгновенно. Единый ID поставки. Подготовка завершена до выпуска. GUID БС 61acacb8-146b-5db6-8156-cd951fe0e804</bpmn:documentation>
+      <bpmn:incoming>C_L1</bpmn:incoming>
+      <bpmn:outgoing>C_L2</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:parallelGateway id="C_fork" name="">
+      <bpmn:documentation> GUID БС a744d466-835c-5365-bd4e-69996657991d</bpmn:documentation>
+      <bpmn:incoming>C_L2</bpmn:incoming>
+      <bpmn:outgoing>C_L3</bpmn:outgoing>
+      <bpmn:outgoing>C_L11</bpmn:outgoing>
+      <bpmn:outgoing>C_L19</bpmn:outgoing>
+      <bpmn:outgoing>C_L27</bpmn:outgoing>
+      <bpmn:outgoing>C_L35</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:parallelGateway id="C_join" name="">
+      <bpmn:documentation> GUID БС df6cbbba-62b4-5e53-8aa8-c2f10f69a325</bpmn:documentation>
+      <bpmn:incoming>C_L10</bpmn:incoming>
+      <bpmn:incoming>C_L18</bpmn:incoming>
+      <bpmn:incoming>C_L26</bpmn:incoming>
+      <bpmn:incoming>C_L34</bpmn:incoming>
+      <bpmn:incoming>C_L42</bpmn:incoming>
+      <bpmn:outgoing>C_L43</bpmn:outgoing>
+    </bpmn:parallelGateway>
+    <bpmn:task id="C_Q" name="P22-P25. Закрыть поставку">
+      <bpmn:documentation>P22-P25. Один раз для пяти уникальных P20 после последнего подтверждения. GUID БС 26afe6a4-b3db-5416-9bd2-6b0e31b15d2e</bpmn:documentation>
+      <bpmn:incoming>C_L43</bpmn:incoming>
+      <bpmn:outgoing>C_L44</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="C_end" name="Поставка закрыта в 1С:WMS">
+      <bpmn:documentation> GUID БС 65187ae2-8597-5f69-846a-5b4168ee9167</bpmn:documentation>
+      <bpmn:incoming>C_L44</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:task id="C_W1" name="Паллета 1 Выпуск +0 с">
+      <bpmn:documentation>Паллета 1. Смещение от выпуска первой паллеты. Ресурс не занимается. GUID БС 79e97e9c-8864-58f6-958f-20fa419d2c93</bpmn:documentation>
+      <bpmn:incoming>C_L3</bpmn:incoming>
+      <bpmn:outgoing>C_L4</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_F1" name="1 · P02а Подвезти к посту">
+      <bpmn:documentation>Паллета 1. P02а. Водитель погрузчика. Выпуск и задание AI04. Вход - Выпуск и назначение машины. Выход - Паллета на посту. Освободить машину, занять пост → P02б. Время в секундах - 120 на паллету, 1 из 2 общих машин. GUID БС f3f8038c-62b2-59c7-aeae-dae2b034bcc0</bpmn:documentation>
+      <bpmn:incoming>C_L4</bpmn:incoming>
+      <bpmn:outgoing>C_L5</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_R1" name="1 · P02б–P16 Принять на посту">
+      <bpmn:documentation>Паллета 1. P02б. Оборудование поста и приёмщик. Доставлена паллета. Вход - ТЕКО, Matrix 220. Выход - Код и событие присутствия. Z01-Z07 → P13. Неоднозначный код → повтор и ТСД → P15 при неуспехе. Время в секундах - 5 внутри 30, техническая разбивка. P13. Адаптер. Код получен или исправлен. Вход - Код и карточка P12. Выход - ID позиции в поставке. P14. Нет позиции → P15. Время в секундах - 10 внутри 30. P14. 1С:WMS. Позиция найдена. Вход - ID позиции, журнал событий. Выход - Разрешение на регистрацию. Совпало → P16. Различие → P15. Повтор → вернуть сохранённый результат без второго токена. Время в секундах - 10 внутри 30. P16. 1С:WMS. Проверки пройдены. Вход - Проверенная позиция. Выход - Одна запись прихода под ограничением. Освободить пост → Z08 и AI01-AI04 → P10. Время в секундах - 5 внутри 30. GUID БС 28135198-3bdb-5c7b-9c65-947f513d8320</bpmn:documentation>
+      <bpmn:incoming>C_L5</bpmn:incoming>
+      <bpmn:outgoing>C_L6</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_M1" name="1 · P10 Передать в ОТК">
+      <bpmn:documentation>Паллета 1. P10. Водитель погрузчика. Задание AI04 и доступная точка передачи. Вход - Задание, разрешённая точка передачи. Выход - Паллета доставлена в ОТК. Освободить машину → очередь на одно из трёх мест → P06. Время в секундах - 300 на паллету, 1 из тех же 2 машин. GUID БС 7750e4c8-1d5f-52d4-b5e9-619a68b5a739</bpmn:documentation>
+      <bpmn:incoming>C_L6</bpmn:incoming>
+      <bpmn:outgoing>C_L7</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_C1" name="1 · P06–P09а Проверить качество">
+      <bpmn:documentation>Паллета 1. P06. Специалист ОТК. Место ОТК свободно, в том числе после повторного допуска. Вход - Партия, код, паспорт. Выход - Идентифицированный объект контроля. P07. Время в секундах - 60 внутри 600. P07. Специалист ОТК. Позиция сверена. Вход - Паллета и задание. Выход - Результат осмотра. P08. Время в секундах - 420 внутри 600. P08. Специалист ОТК. Осмотр завершён. Вход - Результат осмотра. Выход - Допуск или отказ. P09а. Время в секундах - 60 внутри 600. P09а. Специалист ОТК. Решение утверждено. Вход - Решение и причина. Выход - Запись ОТК. Освободить место → P09б. Время в секундах - 60 внутри 600. GUID БС 023b9ab6-6682-564a-ac0f-33865afec1d8</bpmn:documentation>
+      <bpmn:incoming>C_L7</bpmn:incoming>
+      <bpmn:outgoing>C_L8</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_S1" name="1 · P09б Передать допуск">
+      <bpmn:documentation>Паллета 1. P09б. Сервис обмена и 1С:WMS. Карточка заполнена. Вход - Запись ОТК. Выход - Подтверждённое решение. Допуск → Z08 и AI01-AI04 → P17. Отказ → P11. Сбой → Z09. Время в секундах - 5 на паллету сверх 600, без занятия места. GUID БС b386db35-a923-518a-a272-37799dbcd189</bpmn:documentation>
+      <bpmn:incoming>C_L8</bpmn:incoming>
+      <bpmn:outgoing>C_L9</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_D1" name="1 · P17–P20 Разместить и сверить адрес">
+      <bpmn:documentation>Паллета 1. P17. 1С:WMS. Допуск и назначение AI04. Вход - Допустимые адреса и рекомендация AI04. Выход - Задание на размещение с версией. P18. Место недоступно → пересогласовать адрес. Нет альтернативы → ожидать свободного места. Время в секундах - 5 внутри 175. P18. Водитель штабелёра. Резерв подтверждён. Вход - Задание на ТСД. Выход - Паллета у ячейки. P19. Время в секундах - 105 внутри 175. P19. Водитель штабелёра. Доставка к стеллажу. Вход - Фактические коды паллеты и ячейки. Выход - Подтверждение водителя. Совпало → P20. Расхождение → P21. Время в секундах - 60 внутри 175. P20. 1С:WMS. Сверены коды и версия. Вход - Коды и актуальная версия задания. Выход - Адрес, статус, время подтверждения. Подтверждено → освободить штабелёр, AI05, синхронизация пяти позиций. Конфликт → P21. Нет ответа → Z09. Время в секундах - 5 внутри 175. GUID БС b6660000-20e0-550b-9eb9-e32887e68280</bpmn:documentation>
+      <bpmn:incoming>C_L9</bpmn:incoming>
+      <bpmn:outgoing>C_L10</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_W2" name="Паллета 2 Выпуск +120 с">
+      <bpmn:documentation>Паллета 2. Смещение от выпуска первой паллеты. Ресурс не занимается. GUID БС 57f73f19-a779-5d8f-aa44-ac0259231a73</bpmn:documentation>
+      <bpmn:incoming>C_L11</bpmn:incoming>
+      <bpmn:outgoing>C_L12</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_F2" name="2 · P02а Подвезти к посту">
+      <bpmn:documentation>Паллета 2. P02а. Водитель погрузчика. Выпуск и задание AI04. Вход - Выпуск и назначение машины. Выход - Паллета на посту. Освободить машину, занять пост → P02б. Время в секундах - 120 на паллету, 1 из 2 общих машин. GUID БС 1eaaefe0-3501-53b4-8ff2-060b91da424b</bpmn:documentation>
+      <bpmn:incoming>C_L12</bpmn:incoming>
+      <bpmn:outgoing>C_L13</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_R2" name="2 · P02б–P16 Принять на посту">
+      <bpmn:documentation>Паллета 2. P02б. Оборудование поста и приёмщик. Доставлена паллета. Вход - ТЕКО, Matrix 220. Выход - Код и событие присутствия. Z01-Z07 → P13. Неоднозначный код → повтор и ТСД → P15 при неуспехе. Время в секундах - 5 внутри 30, техническая разбивка. P13. Адаптер. Код получен или исправлен. Вход - Код и карточка P12. Выход - ID позиции в поставке. P14. Нет позиции → P15. Время в секундах - 10 внутри 30. P14. 1С:WMS. Позиция найдена. Вход - ID позиции, журнал событий. Выход - Разрешение на регистрацию. Совпало → P16. Различие → P15. Повтор → вернуть сохранённый результат без второго токена. Время в секундах - 10 внутри 30. P16. 1С:WMS. Проверки пройдены. Вход - Проверенная позиция. Выход - Одна запись прихода под ограничением. Освободить пост → Z08 и AI01-AI04 → P10. Время в секундах - 5 внутри 30. GUID БС a501b5bb-12a3-5a6d-ba01-823412a34940</bpmn:documentation>
+      <bpmn:incoming>C_L13</bpmn:incoming>
+      <bpmn:outgoing>C_L14</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_M2" name="2 · P10 Передать в ОТК">
+      <bpmn:documentation>Паллета 2. P10. Водитель погрузчика. Задание AI04 и доступная точка передачи. Вход - Задание, разрешённая точка передачи. Выход - Паллета доставлена в ОТК. Освободить машину → очередь на одно из трёх мест → P06. Время в секундах - 300 на паллету, 1 из тех же 2 машин. GUID БС 705f6ec8-97a8-5197-9b1a-05102e406dd9</bpmn:documentation>
+      <bpmn:incoming>C_L14</bpmn:incoming>
+      <bpmn:outgoing>C_L15</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_C2" name="2 · P06–P09а Проверить качество">
+      <bpmn:documentation>Паллета 2. P06. Специалист ОТК. Место ОТК свободно, в том числе после повторного допуска. Вход - Партия, код, паспорт. Выход - Идентифицированный объект контроля. P07. Время в секундах - 60 внутри 600. P07. Специалист ОТК. Позиция сверена. Вход - Паллета и задание. Выход - Результат осмотра. P08. Время в секундах - 420 внутри 600. P08. Специалист ОТК. Осмотр завершён. Вход - Результат осмотра. Выход - Допуск или отказ. P09а. Время в секундах - 60 внутри 600. P09а. Специалист ОТК. Решение утверждено. Вход - Решение и причина. Выход - Запись ОТК. Освободить место → P09б. Время в секундах - 60 внутри 600. GUID БС 3c472ea6-c7b6-55bd-b6b6-bf68bec2c5e5</bpmn:documentation>
+      <bpmn:incoming>C_L15</bpmn:incoming>
+      <bpmn:outgoing>C_L16</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_S2" name="2 · P09б Передать допуск">
+      <bpmn:documentation>Паллета 2. P09б. Сервис обмена и 1С:WMS. Карточка заполнена. Вход - Запись ОТК. Выход - Подтверждённое решение. Допуск → Z08 и AI01-AI04 → P17. Отказ → P11. Сбой → Z09. Время в секундах - 5 на паллету сверх 600, без занятия места. GUID БС f7f65c65-a39f-53c2-98af-768770ebdf32</bpmn:documentation>
+      <bpmn:incoming>C_L16</bpmn:incoming>
+      <bpmn:outgoing>C_L17</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_D2" name="2 · P17–P20 Разместить и сверить адрес">
+      <bpmn:documentation>Паллета 2. P17. 1С:WMS. Допуск и назначение AI04. Вход - Допустимые адреса и рекомендация AI04. Выход - Задание на размещение с версией. P18. Место недоступно → пересогласовать адрес. Нет альтернативы → ожидать свободного места. Время в секундах - 5 внутри 175. P18. Водитель штабелёра. Резерв подтверждён. Вход - Задание на ТСД. Выход - Паллета у ячейки. P19. Время в секундах - 105 внутри 175. P19. Водитель штабелёра. Доставка к стеллажу. Вход - Фактические коды паллеты и ячейки. Выход - Подтверждение водителя. Совпало → P20. Расхождение → P21. Время в секундах - 60 внутри 175. P20. 1С:WMS. Сверены коды и версия. Вход - Коды и актуальная версия задания. Выход - Адрес, статус, время подтверждения. Подтверждено → освободить штабелёр, AI05, синхронизация пяти позиций. Конфликт → P21. Нет ответа → Z09. Время в секундах - 5 внутри 175. GUID БС 36fe90fc-dcc2-50a9-82f7-5a7d94f8e62b</bpmn:documentation>
+      <bpmn:incoming>C_L17</bpmn:incoming>
+      <bpmn:outgoing>C_L18</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_W3" name="Паллета 3 Выпуск +240 с">
+      <bpmn:documentation>Паллета 3. Смещение от выпуска первой паллеты. Ресурс не занимается. GUID БС 7273e9eb-4050-5a2d-a41f-64a814589686</bpmn:documentation>
+      <bpmn:incoming>C_L19</bpmn:incoming>
+      <bpmn:outgoing>C_L20</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_F3" name="3 · P02а Подвезти к посту">
+      <bpmn:documentation>Паллета 3. P02а. Водитель погрузчика. Выпуск и задание AI04. Вход - Выпуск и назначение машины. Выход - Паллета на посту. Освободить машину, занять пост → P02б. Время в секундах - 120 на паллету, 1 из 2 общих машин. GUID БС 8d925276-0d3d-56c0-9f23-b94a3bf1b0db</bpmn:documentation>
+      <bpmn:incoming>C_L20</bpmn:incoming>
+      <bpmn:outgoing>C_L21</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_R3" name="3 · P02б–P16 Принять на посту">
+      <bpmn:documentation>Паллета 3. P02б. Оборудование поста и приёмщик. Доставлена паллета. Вход - ТЕКО, Matrix 220. Выход - Код и событие присутствия. Z01-Z07 → P13. Неоднозначный код → повтор и ТСД → P15 при неуспехе. Время в секундах - 5 внутри 30, техническая разбивка. P13. Адаптер. Код получен или исправлен. Вход - Код и карточка P12. Выход - ID позиции в поставке. P14. Нет позиции → P15. Время в секундах - 10 внутри 30. P14. 1С:WMS. Позиция найдена. Вход - ID позиции, журнал событий. Выход - Разрешение на регистрацию. Совпало → P16. Различие → P15. Повтор → вернуть сохранённый результат без второго токена. Время в секундах - 10 внутри 30. P16. 1С:WMS. Проверки пройдены. Вход - Проверенная позиция. Выход - Одна запись прихода под ограничением. Освободить пост → Z08 и AI01-AI04 → P10. Время в секундах - 5 внутри 30. GUID БС fa6abfb1-2817-59c0-a429-6353c2d20251</bpmn:documentation>
+      <bpmn:incoming>C_L21</bpmn:incoming>
+      <bpmn:outgoing>C_L22</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_M3" name="3 · P10 Передать в ОТК">
+      <bpmn:documentation>Паллета 3. P10. Водитель погрузчика. Задание AI04 и доступная точка передачи. Вход - Задание, разрешённая точка передачи. Выход - Паллета доставлена в ОТК. Освободить машину → очередь на одно из трёх мест → P06. Время в секундах - 300 на паллету, 1 из тех же 2 машин. GUID БС 72a45c8f-024f-5fd9-b857-fe992fe5f7e8</bpmn:documentation>
+      <bpmn:incoming>C_L22</bpmn:incoming>
+      <bpmn:outgoing>C_L23</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_C3" name="3 · P06–P09а Проверить качество">
+      <bpmn:documentation>Паллета 3. P06. Специалист ОТК. Место ОТК свободно, в том числе после повторного допуска. Вход - Партия, код, паспорт. Выход - Идентифицированный объект контроля. P07. Время в секундах - 60 внутри 600. P07. Специалист ОТК. Позиция сверена. Вход - Паллета и задание. Выход - Результат осмотра. P08. Время в секундах - 420 внутри 600. P08. Специалист ОТК. Осмотр завершён. Вход - Результат осмотра. Выход - Допуск или отказ. P09а. Время в секундах - 60 внутри 600. P09а. Специалист ОТК. Решение утверждено. Вход - Решение и причина. Выход - Запись ОТК. Освободить место → P09б. Время в секундах - 60 внутри 600. GUID БС 3d767df8-6a62-5d0f-a245-9844819f19e6</bpmn:documentation>
+      <bpmn:incoming>C_L23</bpmn:incoming>
+      <bpmn:outgoing>C_L24</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_S3" name="3 · P09б Передать допуск">
+      <bpmn:documentation>Паллета 3. P09б. Сервис обмена и 1С:WMS. Карточка заполнена. Вход - Запись ОТК. Выход - Подтверждённое решение. Допуск → Z08 и AI01-AI04 → P17. Отказ → P11. Сбой → Z09. Время в секундах - 5 на паллету сверх 600, без занятия места. GUID БС adec2db4-cdb0-5a99-8769-20c9eb8f5bc0</bpmn:documentation>
+      <bpmn:incoming>C_L24</bpmn:incoming>
+      <bpmn:outgoing>C_L25</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_D3" name="3 · P17–P20 Разместить и сверить адрес">
+      <bpmn:documentation>Паллета 3. P17. 1С:WMS. Допуск и назначение AI04. Вход - Допустимые адреса и рекомендация AI04. Выход - Задание на размещение с версией. P18. Место недоступно → пересогласовать адрес. Нет альтернативы → ожидать свободного места. Время в секундах - 5 внутри 175. P18. Водитель штабелёра. Резерв подтверждён. Вход - Задание на ТСД. Выход - Паллета у ячейки. P19. Время в секундах - 105 внутри 175. P19. Водитель штабелёра. Доставка к стеллажу. Вход - Фактические коды паллеты и ячейки. Выход - Подтверждение водителя. Совпало → P20. Расхождение → P21. Время в секундах - 60 внутри 175. P20. 1С:WMS. Сверены коды и версия. Вход - Коды и актуальная версия задания. Выход - Адрес, статус, время подтверждения. Подтверждено → освободить штабелёр, AI05, синхронизация пяти позиций. Конфликт → P21. Нет ответа → Z09. Время в секундах - 5 внутри 175. GUID БС 1cc7bb4f-5d87-5538-ab7e-650be0f03d4b</bpmn:documentation>
+      <bpmn:incoming>C_L25</bpmn:incoming>
+      <bpmn:outgoing>C_L26</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_W4" name="Паллета 4 Выпуск +360 с">
+      <bpmn:documentation>Паллета 4. Смещение от выпуска первой паллеты. Ресурс не занимается. GUID БС 47c1bf88-0937-56fa-ae8b-2171e4890065</bpmn:documentation>
+      <bpmn:incoming>C_L27</bpmn:incoming>
+      <bpmn:outgoing>C_L28</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_F4" name="4 · P02а Подвезти к посту">
+      <bpmn:documentation>Паллета 4. P02а. Водитель погрузчика. Выпуск и задание AI04. Вход - Выпуск и назначение машины. Выход - Паллета на посту. Освободить машину, занять пост → P02б. Время в секундах - 120 на паллету, 1 из 2 общих машин. GUID БС 9983559e-d7b2-5fa1-b57d-ee64d9e02900</bpmn:documentation>
+      <bpmn:incoming>C_L28</bpmn:incoming>
+      <bpmn:outgoing>C_L29</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_R4" name="4 · P02б–P16 Принять на посту">
+      <bpmn:documentation>Паллета 4. P02б. Оборудование поста и приёмщик. Доставлена паллета. Вход - ТЕКО, Matrix 220. Выход - Код и событие присутствия. Z01-Z07 → P13. Неоднозначный код → повтор и ТСД → P15 при неуспехе. Время в секундах - 5 внутри 30, техническая разбивка. P13. Адаптер. Код получен или исправлен. Вход - Код и карточка P12. Выход - ID позиции в поставке. P14. Нет позиции → P15. Время в секундах - 10 внутри 30. P14. 1С:WMS. Позиция найдена. Вход - ID позиции, журнал событий. Выход - Разрешение на регистрацию. Совпало → P16. Различие → P15. Повтор → вернуть сохранённый результат без второго токена. Время в секундах - 10 внутри 30. P16. 1С:WMS. Проверки пройдены. Вход - Проверенная позиция. Выход - Одна запись прихода под ограничением. Освободить пост → Z08 и AI01-AI04 → P10. Время в секундах - 5 внутри 30. GUID БС 88dfc7b6-189c-5799-8a22-5753c49b58e8</bpmn:documentation>
+      <bpmn:incoming>C_L29</bpmn:incoming>
+      <bpmn:outgoing>C_L30</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_M4" name="4 · P10 Передать в ОТК">
+      <bpmn:documentation>Паллета 4. P10. Водитель погрузчика. Задание AI04 и доступная точка передачи. Вход - Задание, разрешённая точка передачи. Выход - Паллета доставлена в ОТК. Освободить машину → очередь на одно из трёх мест → P06. Время в секундах - 300 на паллету, 1 из тех же 2 машин. GUID БС aef50b7e-1abd-51e0-a0f2-b9913ca4c8c0</bpmn:documentation>
+      <bpmn:incoming>C_L30</bpmn:incoming>
+      <bpmn:outgoing>C_L31</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_C4" name="4 · P06–P09а Проверить качество">
+      <bpmn:documentation>Паллета 4. P06. Специалист ОТК. Место ОТК свободно, в том числе после повторного допуска. Вход - Партия, код, паспорт. Выход - Идентифицированный объект контроля. P07. Время в секундах - 60 внутри 600. P07. Специалист ОТК. Позиция сверена. Вход - Паллета и задание. Выход - Результат осмотра. P08. Время в секундах - 420 внутри 600. P08. Специалист ОТК. Осмотр завершён. Вход - Результат осмотра. Выход - Допуск или отказ. P09а. Время в секундах - 60 внутри 600. P09а. Специалист ОТК. Решение утверждено. Вход - Решение и причина. Выход - Запись ОТК. Освободить место → P09б. Время в секундах - 60 внутри 600. GUID БС d7aa2573-e362-5913-8c2b-120aa9339fd2</bpmn:documentation>
+      <bpmn:incoming>C_L31</bpmn:incoming>
+      <bpmn:outgoing>C_L32</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_S4" name="4 · P09б Передать допуск">
+      <bpmn:documentation>Паллета 4. P09б. Сервис обмена и 1С:WMS. Карточка заполнена. Вход - Запись ОТК. Выход - Подтверждённое решение. Допуск → Z08 и AI01-AI04 → P17. Отказ → P11. Сбой → Z09. Время в секундах - 5 на паллету сверх 600, без занятия места. GUID БС 1c3e4b5d-3fa0-534c-bf6f-725f1d3cc554</bpmn:documentation>
+      <bpmn:incoming>C_L32</bpmn:incoming>
+      <bpmn:outgoing>C_L33</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_D4" name="4 · P17–P20 Разместить и сверить адрес">
+      <bpmn:documentation>Паллета 4. P17. 1С:WMS. Допуск и назначение AI04. Вход - Допустимые адреса и рекомендация AI04. Выход - Задание на размещение с версией. P18. Место недоступно → пересогласовать адрес. Нет альтернативы → ожидать свободного места. Время в секундах - 5 внутри 175. P18. Водитель штабелёра. Резерв подтверждён. Вход - Задание на ТСД. Выход - Паллета у ячейки. P19. Время в секундах - 105 внутри 175. P19. Водитель штабелёра. Доставка к стеллажу. Вход - Фактические коды паллеты и ячейки. Выход - Подтверждение водителя. Совпало → P20. Расхождение → P21. Время в секундах - 60 внутри 175. P20. 1С:WMS. Сверены коды и версия. Вход - Коды и актуальная версия задания. Выход - Адрес, статус, время подтверждения. Подтверждено → освободить штабелёр, AI05, синхронизация пяти позиций. Конфликт → P21. Нет ответа → Z09. Время в секундах - 5 внутри 175. GUID БС 1017fa2e-a012-50c2-ab66-9bf994eadd8b</bpmn:documentation>
+      <bpmn:incoming>C_L33</bpmn:incoming>
+      <bpmn:outgoing>C_L34</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_W5" name="Паллета 5 Выпуск +480 с">
+      <bpmn:documentation>Паллета 5. Смещение от выпуска первой паллеты. Ресурс не занимается. GUID БС 5f2093b2-31d4-5a75-a795-fc12d3b43cbf</bpmn:documentation>
+      <bpmn:incoming>C_L35</bpmn:incoming>
+      <bpmn:outgoing>C_L36</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_F5" name="5 · P02а Подвезти к посту">
+      <bpmn:documentation>Паллета 5. P02а. Водитель погрузчика. Выпуск и задание AI04. Вход - Выпуск и назначение машины. Выход - Паллета на посту. Освободить машину, занять пост → P02б. Время в секундах - 120 на паллету, 1 из 2 общих машин. GUID БС 3266e985-2197-5459-9294-45ade6cf84b8</bpmn:documentation>
+      <bpmn:incoming>C_L36</bpmn:incoming>
+      <bpmn:outgoing>C_L37</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_R5" name="5 · P02б–P16 Принять на посту">
+      <bpmn:documentation>Паллета 5. P02б. Оборудование поста и приёмщик. Доставлена паллета. Вход - ТЕКО, Matrix 220. Выход - Код и событие присутствия. Z01-Z07 → P13. Неоднозначный код → повтор и ТСД → P15 при неуспехе. Время в секундах - 5 внутри 30, техническая разбивка. P13. Адаптер. Код получен или исправлен. Вход - Код и карточка P12. Выход - ID позиции в поставке. P14. Нет позиции → P15. Время в секундах - 10 внутри 30. P14. 1С:WMS. Позиция найдена. Вход - ID позиции, журнал событий. Выход - Разрешение на регистрацию. Совпало → P16. Различие → P15. Повтор → вернуть сохранённый результат без второго токена. Время в секундах - 10 внутри 30. P16. 1С:WMS. Проверки пройдены. Вход - Проверенная позиция. Выход - Одна запись прихода под ограничением. Освободить пост → Z08 и AI01-AI04 → P10. Время в секундах - 5 внутри 30. GUID БС 7ef3be58-b0e1-54f8-b123-a67bfa9a3433</bpmn:documentation>
+      <bpmn:incoming>C_L37</bpmn:incoming>
+      <bpmn:outgoing>C_L38</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_M5" name="5 · P10 Передать в ОТК">
+      <bpmn:documentation>Паллета 5. P10. Водитель погрузчика. Задание AI04 и доступная точка передачи. Вход - Задание, разрешённая точка передачи. Выход - Паллета доставлена в ОТК. Освободить машину → очередь на одно из трёх мест → P06. Время в секундах - 300 на паллету, 1 из тех же 2 машин. GUID БС bf428f82-1a83-53e5-b344-12e72b4692e8</bpmn:documentation>
+      <bpmn:incoming>C_L38</bpmn:incoming>
+      <bpmn:outgoing>C_L39</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_C5" name="5 · P06–P09а Проверить качество">
+      <bpmn:documentation>Паллета 5. P06. Специалист ОТК. Место ОТК свободно, в том числе после повторного допуска. Вход - Партия, код, паспорт. Выход - Идентифицированный объект контроля. P07. Время в секундах - 60 внутри 600. P07. Специалист ОТК. Позиция сверена. Вход - Паллета и задание. Выход - Результат осмотра. P08. Время в секундах - 420 внутри 600. P08. Специалист ОТК. Осмотр завершён. Вход - Результат осмотра. Выход - Допуск или отказ. P09а. Время в секундах - 60 внутри 600. P09а. Специалист ОТК. Решение утверждено. Вход - Решение и причина. Выход - Запись ОТК. Освободить место → P09б. Время в секундах - 60 внутри 600. GUID БС f801831b-9238-5a4a-a480-da3589c3353d</bpmn:documentation>
+      <bpmn:incoming>C_L39</bpmn:incoming>
+      <bpmn:outgoing>C_L40</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_S5" name="5 · P09б Передать допуск">
+      <bpmn:documentation>Паллета 5. P09б. Сервис обмена и 1С:WMS. Карточка заполнена. Вход - Запись ОТК. Выход - Подтверждённое решение. Допуск → Z08 и AI01-AI04 → P17. Отказ → P11. Сбой → Z09. Время в секундах - 5 на паллету сверх 600, без занятия места. GUID БС 59a86b10-d629-5b4b-882d-df4df00fea98</bpmn:documentation>
+      <bpmn:incoming>C_L40</bpmn:incoming>
+      <bpmn:outgoing>C_L41</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="C_D5" name="5 · P17–P20 Разместить и сверить адрес">
+      <bpmn:documentation>Паллета 5. P17. 1С:WMS. Допуск и назначение AI04. Вход - Допустимые адреса и рекомендация AI04. Выход - Задание на размещение с версией. P18. Место недоступно → пересогласовать адрес. Нет альтернативы → ожидать свободного места. Время в секундах - 5 внутри 175. P18. Водитель штабелёра. Резерв подтверждён. Вход - Задание на ТСД. Выход - Паллета у ячейки. P19. Время в секундах - 105 внутри 175. P19. Водитель штабелёра. Доставка к стеллажу. Вход - Фактические коды паллеты и ячейки. Выход - Подтверждение водителя. Совпало → P20. Расхождение → P21. Время в секундах - 60 внутри 175. P20. 1С:WMS. Сверены коды и версия. Вход - Коды и актуальная версия задания. Выход - Адрес, статус, время подтверждения. Подтверждено → освободить штабелёр, AI05, синхронизация пяти позиций. Конфликт → P21. Нет ответа → Z09. Время в секундах - 5 внутри 175. GUID БС 2c90d6d8-db11-5523-b61b-c9a2ed58f3d4</bpmn:documentation>
+      <bpmn:incoming>C_L41</bpmn:incoming>
+      <bpmn:outgoing>C_L42</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:sequenceFlow name="" id="C_L1" sourceRef="C_start" targetRef="C_open"/>
+    <bpmn:sequenceFlow name="" id="C_L2" sourceRef="C_open" targetRef="C_fork"/>
+    <bpmn:sequenceFlow name="" id="C_L3" sourceRef="C_fork" targetRef="C_W1"/>
+    <bpmn:sequenceFlow name="" id="C_L4" sourceRef="C_W1" targetRef="C_F1"/>
+    <bpmn:sequenceFlow name="" id="C_L5" sourceRef="C_F1" targetRef="C_R1"/>
+    <bpmn:sequenceFlow name="" id="C_L6" sourceRef="C_R1" targetRef="C_M1"/>
+    <bpmn:sequenceFlow name="" id="C_L7" sourceRef="C_M1" targetRef="C_C1"/>
+    <bpmn:sequenceFlow name="" id="C_L8" sourceRef="C_C1" targetRef="C_S1"/>
+    <bpmn:sequenceFlow name="" id="C_L9" sourceRef="C_S1" targetRef="C_D1"/>
+    <bpmn:sequenceFlow name="" id="C_L10" sourceRef="C_D1" targetRef="C_join"/>
+    <bpmn:sequenceFlow name="" id="C_L11" sourceRef="C_fork" targetRef="C_W2"/>
+    <bpmn:sequenceFlow name="" id="C_L12" sourceRef="C_W2" targetRef="C_F2"/>
+    <bpmn:sequenceFlow name="" id="C_L13" sourceRef="C_F2" targetRef="C_R2"/>
+    <bpmn:sequenceFlow name="" id="C_L14" sourceRef="C_R2" targetRef="C_M2"/>
+    <bpmn:sequenceFlow name="" id="C_L15" sourceRef="C_M2" targetRef="C_C2"/>
+    <bpmn:sequenceFlow name="" id="C_L16" sourceRef="C_C2" targetRef="C_S2"/>
+    <bpmn:sequenceFlow name="" id="C_L17" sourceRef="C_S2" targetRef="C_D2"/>
+    <bpmn:sequenceFlow name="" id="C_L18" sourceRef="C_D2" targetRef="C_join"/>
+    <bpmn:sequenceFlow name="" id="C_L19" sourceRef="C_fork" targetRef="C_W3"/>
+    <bpmn:sequenceFlow name="" id="C_L20" sourceRef="C_W3" targetRef="C_F3"/>
+    <bpmn:sequenceFlow name="" id="C_L21" sourceRef="C_F3" targetRef="C_R3"/>
+    <bpmn:sequenceFlow name="" id="C_L22" sourceRef="C_R3" targetRef="C_M3"/>
+    <bpmn:sequenceFlow name="" id="C_L23" sourceRef="C_M3" targetRef="C_C3"/>
+    <bpmn:sequenceFlow name="" id="C_L24" sourceRef="C_C3" targetRef="C_S3"/>
+    <bpmn:sequenceFlow name="" id="C_L25" sourceRef="C_S3" targetRef="C_D3"/>
+    <bpmn:sequenceFlow name="" id="C_L26" sourceRef="C_D3" targetRef="C_join"/>
+    <bpmn:sequenceFlow name="" id="C_L27" sourceRef="C_fork" targetRef="C_W4"/>
+    <bpmn:sequenceFlow name="" id="C_L28" sourceRef="C_W4" targetRef="C_F4"/>
+    <bpmn:sequenceFlow name="" id="C_L29" sourceRef="C_F4" targetRef="C_R4"/>
+    <bpmn:sequenceFlow name="" id="C_L30" sourceRef="C_R4" targetRef="C_M4"/>
+    <bpmn:sequenceFlow name="" id="C_L31" sourceRef="C_M4" targetRef="C_C4"/>
+    <bpmn:sequenceFlow name="" id="C_L32" sourceRef="C_C4" targetRef="C_S4"/>
+    <bpmn:sequenceFlow name="" id="C_L33" sourceRef="C_S4" targetRef="C_D4"/>
+    <bpmn:sequenceFlow name="" id="C_L34" sourceRef="C_D4" targetRef="C_join"/>
+    <bpmn:sequenceFlow name="" id="C_L35" sourceRef="C_fork" targetRef="C_W5"/>
+    <bpmn:sequenceFlow name="" id="C_L36" sourceRef="C_W5" targetRef="C_F5"/>
+    <bpmn:sequenceFlow name="" id="C_L37" sourceRef="C_F5" targetRef="C_R5"/>
+    <bpmn:sequenceFlow name="" id="C_L38" sourceRef="C_R5" targetRef="C_M5"/>
+    <bpmn:sequenceFlow name="" id="C_L39" sourceRef="C_M5" targetRef="C_C5"/>
+    <bpmn:sequenceFlow name="" id="C_L40" sourceRef="C_C5" targetRef="C_S5"/>
+    <bpmn:sequenceFlow name="" id="C_L41" sourceRef="C_S5" targetRef="C_D5"/>
+    <bpmn:sequenceFlow name="" id="C_L42" sourceRef="C_D5" targetRef="C_join"/>
+    <bpmn:sequenceFlow name="" id="C_L43" sourceRef="C_join" targetRef="C_Q"/>
+    <bpmn:sequenceFlow name="" id="C_L44" sourceRef="C_Q" targetRef="C_end"/>
+  </bpmn:process>
+  <bpmn:collaboration id="C_Co">
+    <bpmn:participant id="C_Pool" name="Склад ПСВ · Приёмка и размещение ПСВ на складе TO-BE (1С WMS, ZIIoT и ИИ ETA) v1" processRef="Process_C"/>
+  </bpmn:collaboration>
+  <bpmndi:BPMNDiagram id="C_View" name="Приёмка и размещение ПСВ на складе TO-BE (1С WMS, ZIIoT и ИИ ETA) v1">
+    <bpmndi:BPMNPlane id="C_Plane" bpmnElement="C_Co">
+      <bpmndi:BPMNShape id="C_Di_Pool" bpmnElement="C_Pool" isHorizontal="true">
+        <dc:Bounds x="10.0" y="50.0" width="1392" height="1616"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_U0" bpmnElement="C_U0" isHorizontal="true">
+        <dc:Bounds x="66.0" y="62.0" width="1320" height="176"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_U1" bpmnElement="C_U1" isHorizontal="true">
+        <dc:Bounds x="66.0" y="238.0" width="1320" height="176"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_U2" bpmnElement="C_U2" isHorizontal="true">
+        <dc:Bounds x="66.0" y="414.0" width="1320" height="176"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_U3" bpmnElement="C_U3" isHorizontal="true">
+        <dc:Bounds x="66.0" y="590.0" width="1320" height="176"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_U4" bpmnElement="C_U4" isHorizontal="true">
+        <dc:Bounds x="66.0" y="766.0" width="1320" height="176"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_U5" bpmnElement="C_U5" isHorizontal="true">
+        <dc:Bounds x="66.0" y="942.0" width="1320" height="176"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_U6" bpmnElement="C_U6" isHorizontal="true">
+        <dc:Bounds x="66.0" y="1118.0" width="1320" height="176"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_U7" bpmnElement="C_U7" isHorizontal="true">
+        <dc:Bounds x="66.0" y="1294.0" width="1320" height="176"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_U8" bpmnElement="C_U8" isHorizontal="true">
+        <dc:Bounds x="66.0" y="1470.0" width="1320" height="176"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_start" bpmnElement="C_start">
+        <dc:Bounds x="206.0" y="126.0" width="40" height="40"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_open" bpmnElement="C_open">
+        <dc:Bounds x="374.0" y="108.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_fork" bpmnElement="C_fork">
+        <dc:Bounds x="738.0" y="122.0" width="48" height="48"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_join" bpmnElement="C_join">
+        <dc:Bounds x="738.0" y="1530.0" width="48" height="48"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_Q" bpmnElement="C_Q">
+        <dc:Bounds x="930.0" y="1516.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_end" bpmnElement="C_end">
+        <dc:Bounds x="1238.0" y="1534.0" width="40" height="40"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_W1" bpmnElement="C_W1">
+        <dc:Bounds x="190.0" y="288.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_F1" bpmnElement="C_F1">
+        <dc:Bounds x="190.0" y="464.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_R1" bpmnElement="C_R1">
+        <dc:Bounds x="190.0" y="640.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_M1" bpmnElement="C_M1">
+        <dc:Bounds x="190.0" y="816.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_C1" bpmnElement="C_C1">
+        <dc:Bounds x="190.0" y="992.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_S1" bpmnElement="C_S1">
+        <dc:Bounds x="190.0" y="1168.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_D1" bpmnElement="C_D1">
+        <dc:Bounds x="190.0" y="1344.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_W2" bpmnElement="C_W2">
+        <dc:Bounds x="430.0" y="288.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_F2" bpmnElement="C_F2">
+        <dc:Bounds x="430.0" y="464.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_R2" bpmnElement="C_R2">
+        <dc:Bounds x="430.0" y="640.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_M2" bpmnElement="C_M2">
+        <dc:Bounds x="430.0" y="816.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_C2" bpmnElement="C_C2">
+        <dc:Bounds x="430.0" y="992.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_S2" bpmnElement="C_S2">
+        <dc:Bounds x="430.0" y="1168.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_D2" bpmnElement="C_D2">
+        <dc:Bounds x="430.0" y="1344.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_W3" bpmnElement="C_W3">
+        <dc:Bounds x="670.0" y="288.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_F3" bpmnElement="C_F3">
+        <dc:Bounds x="670.0" y="464.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_R3" bpmnElement="C_R3">
+        <dc:Bounds x="670.0" y="640.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_M3" bpmnElement="C_M3">
+        <dc:Bounds x="670.0" y="816.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_C3" bpmnElement="C_C3">
+        <dc:Bounds x="670.0" y="992.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_S3" bpmnElement="C_S3">
+        <dc:Bounds x="670.0" y="1168.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_D3" bpmnElement="C_D3">
+        <dc:Bounds x="670.0" y="1344.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_W4" bpmnElement="C_W4">
+        <dc:Bounds x="910.0" y="288.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_F4" bpmnElement="C_F4">
+        <dc:Bounds x="910.0" y="464.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_R4" bpmnElement="C_R4">
+        <dc:Bounds x="910.0" y="640.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_M4" bpmnElement="C_M4">
+        <dc:Bounds x="910.0" y="816.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_C4" bpmnElement="C_C4">
+        <dc:Bounds x="910.0" y="992.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_S4" bpmnElement="C_S4">
+        <dc:Bounds x="910.0" y="1168.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_D4" bpmnElement="C_D4">
+        <dc:Bounds x="910.0" y="1344.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_W5" bpmnElement="C_W5">
+        <dc:Bounds x="1150.0" y="288.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_F5" bpmnElement="C_F5">
+        <dc:Bounds x="1150.0" y="464.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_R5" bpmnElement="C_R5">
+        <dc:Bounds x="1150.0" y="640.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_M5" bpmnElement="C_M5">
+        <dc:Bounds x="1150.0" y="816.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_C5" bpmnElement="C_C5">
+        <dc:Bounds x="1150.0" y="992.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_S5" bpmnElement="C_S5">
+        <dc:Bounds x="1150.0" y="1168.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="C_Di_D5" bpmnElement="C_D5">
+        <dc:Bounds x="1150.0" y="1344.0" width="184" height="76"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="C_Di_L1" bpmnElement="C_L1">
+        <di:waypoint x="246" y="146"/>
+        <di:waypoint x="374" y="146"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L2" bpmnElement="C_L2">
+        <di:waypoint x="558" y="146"/>
+        <di:waypoint x="738" y="146"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L3" bpmnElement="C_L3">
+        <di:waypoint x="748.0" y="156.0"/>
+        <di:waypoint x="748.0" y="202"/>
+        <di:waypoint x="282" y="202"/>
+        <di:waypoint x="282" y="288.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L4" bpmnElement="C_L4">
+        <di:waypoint x="282" y="364.0"/>
+        <di:waypoint x="282" y="464.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L5" bpmnElement="C_L5">
+        <di:waypoint x="282" y="540.0"/>
+        <di:waypoint x="282" y="640.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L6" bpmnElement="C_L6">
+        <di:waypoint x="282" y="716.0"/>
+        <di:waypoint x="282" y="816.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L7" bpmnElement="C_L7">
+        <di:waypoint x="282" y="892.0"/>
+        <di:waypoint x="282" y="992.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L8" bpmnElement="C_L8">
+        <di:waypoint x="282" y="1068.0"/>
+        <di:waypoint x="282" y="1168.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L9" bpmnElement="C_L9">
+        <di:waypoint x="282" y="1244.0"/>
+        <di:waypoint x="282" y="1344.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L10" bpmnElement="C_L10">
+        <di:waypoint x="282" y="1420.0"/>
+        <di:waypoint x="282" y="1498"/>
+        <di:waypoint x="748.0" y="1498"/>
+        <di:waypoint x="748.0" y="1544.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L11" bpmnElement="C_L11">
+        <di:waypoint x="755.0" y="163.0"/>
+        <di:waypoint x="755.0" y="218"/>
+        <di:waypoint x="522" y="218"/>
+        <di:waypoint x="522" y="288.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L12" bpmnElement="C_L12">
+        <di:waypoint x="522" y="364.0"/>
+        <di:waypoint x="522" y="464.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L13" bpmnElement="C_L13">
+        <di:waypoint x="522" y="540.0"/>
+        <di:waypoint x="522" y="640.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L14" bpmnElement="C_L14">
+        <di:waypoint x="522" y="716.0"/>
+        <di:waypoint x="522" y="816.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L15" bpmnElement="C_L15">
+        <di:waypoint x="522" y="892.0"/>
+        <di:waypoint x="522" y="992.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L16" bpmnElement="C_L16">
+        <di:waypoint x="522" y="1068.0"/>
+        <di:waypoint x="522" y="1168.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L17" bpmnElement="C_L17">
+        <di:waypoint x="522" y="1244.0"/>
+        <di:waypoint x="522" y="1344.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L18" bpmnElement="C_L18">
+        <di:waypoint x="522" y="1420.0"/>
+        <di:waypoint x="522" y="1482"/>
+        <di:waypoint x="755.0" y="1482"/>
+        <di:waypoint x="755.0" y="1537.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L19" bpmnElement="C_L19">
+        <di:waypoint x="762" y="170"/>
+        <di:waypoint x="762" y="288.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L20" bpmnElement="C_L20">
+        <di:waypoint x="762" y="364.0"/>
+        <di:waypoint x="762" y="464.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L21" bpmnElement="C_L21">
+        <di:waypoint x="762" y="540.0"/>
+        <di:waypoint x="762" y="640.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L22" bpmnElement="C_L22">
+        <di:waypoint x="762" y="716.0"/>
+        <di:waypoint x="762" y="816.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L23" bpmnElement="C_L23">
+        <di:waypoint x="762" y="892.0"/>
+        <di:waypoint x="762" y="992.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L24" bpmnElement="C_L24">
+        <di:waypoint x="762" y="1068.0"/>
+        <di:waypoint x="762" y="1168.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L25" bpmnElement="C_L25">
+        <di:waypoint x="762" y="1244.0"/>
+        <di:waypoint x="762" y="1344.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L26" bpmnElement="C_L26">
+        <di:waypoint x="762" y="1420.0"/>
+        <di:waypoint x="762" y="1530"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L27" bpmnElement="C_L27">
+        <di:waypoint x="769.0" y="163.0"/>
+        <di:waypoint x="769.0" y="218"/>
+        <di:waypoint x="1002" y="218"/>
+        <di:waypoint x="1002" y="288.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L28" bpmnElement="C_L28">
+        <di:waypoint x="1002" y="364.0"/>
+        <di:waypoint x="1002" y="464.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L29" bpmnElement="C_L29">
+        <di:waypoint x="1002" y="540.0"/>
+        <di:waypoint x="1002" y="640.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L30" bpmnElement="C_L30">
+        <di:waypoint x="1002" y="716.0"/>
+        <di:waypoint x="1002" y="816.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L31" bpmnElement="C_L31">
+        <di:waypoint x="1002" y="892.0"/>
+        <di:waypoint x="1002" y="992.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L32" bpmnElement="C_L32">
+        <di:waypoint x="1002" y="1068.0"/>
+        <di:waypoint x="1002" y="1168.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L33" bpmnElement="C_L33">
+        <di:waypoint x="1002" y="1244.0"/>
+        <di:waypoint x="1002" y="1344.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L34" bpmnElement="C_L34">
+        <di:waypoint x="1002" y="1420.0"/>
+        <di:waypoint x="1002" y="1482"/>
+        <di:waypoint x="769.0" y="1482"/>
+        <di:waypoint x="769.0" y="1537.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L35" bpmnElement="C_L35">
+        <di:waypoint x="776.0" y="156.0"/>
+        <di:waypoint x="776.0" y="202"/>
+        <di:waypoint x="1242" y="202"/>
+        <di:waypoint x="1242" y="288.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L36" bpmnElement="C_L36">
+        <di:waypoint x="1242" y="364.0"/>
+        <di:waypoint x="1242" y="464.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L37" bpmnElement="C_L37">
+        <di:waypoint x="1242" y="540.0"/>
+        <di:waypoint x="1242" y="640.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L38" bpmnElement="C_L38">
+        <di:waypoint x="1242" y="716.0"/>
+        <di:waypoint x="1242" y="816.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L39" bpmnElement="C_L39">
+        <di:waypoint x="1242" y="892.0"/>
+        <di:waypoint x="1242" y="992.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L40" bpmnElement="C_L40">
+        <di:waypoint x="1242" y="1068.0"/>
+        <di:waypoint x="1242" y="1168.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L41" bpmnElement="C_L41">
+        <di:waypoint x="1242" y="1244.0"/>
+        <di:waypoint x="1242" y="1344.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L42" bpmnElement="C_L42">
+        <di:waypoint x="1242" y="1420.0"/>
+        <di:waypoint x="1242" y="1498"/>
+        <di:waypoint x="776.0" y="1498"/>
+        <di:waypoint x="776.0" y="1544.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L43" bpmnElement="C_L43">
+        <di:waypoint x="786" y="1554"/>
+        <di:waypoint x="930" y="1554"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="C_Di_L44" bpmnElement="C_L44">
+        <di:waypoint x="1114" y="1554"/>
+        <di:waypoint x="1238" y="1554"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
